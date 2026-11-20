@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/records/records",
+    "pages/team/team",
+    "pages/profile/profile",
+    "pages/room/room",
+    "pages/score/score",
+    "pages/result/result",
+    "pages/hidden/hidden"
+  ],
+  "window": {
+    "navigationBarTitleText": "麻将计分",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f7f8"
+  },
+  "tabBar": {
+    "color": "#8a9199",
+    "selectedColor": "#17a34a",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/records/records",
+        "text": "记录"
+      },
+      {
+        "pagePath": "pages/team/team",
+        "text": "战队"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}

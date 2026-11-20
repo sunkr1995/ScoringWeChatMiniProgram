@@ -1,0 +1,1 @@
+{"permissions":{"openapi":["wxacode.getUnlimited"]},"triggers":[{"name":"closeInactiveRooms","type":"timer","config":"0 */10 * * * * *"}]}

@@ -1,0 +1,38 @@
+# Dependencies and WeChat npm build output
+node_modules/
+miniprogram_npm/
+
+# Local WeChat Developer Tools preferences (keep project.config.json)
+project.private.config.json
+
+# Logs and temporary output
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.bak
+coverage/
+.nyc_output/
+tmp/
+temp/
+
+# Local history snapshots and generated migration bundles
+/scripts/legacy-source.json
+/scripts/legacy-prepared.json
+
+# Secrets and developer-specific environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private.*.json
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
