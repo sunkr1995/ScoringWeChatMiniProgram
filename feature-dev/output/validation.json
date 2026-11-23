@@ -1,0 +1,36 @@
+{
+  "seed": 20261123,
+  "sourceSha256": "2a7eefc39084963243c6b6dc2161ade7d84418e1cc445d8cb4fc87362a06f15c",
+  "users": 16,
+  "teamMembers": 10,
+  "matches": 140,
+  "rounds": 1384,
+  "roundCounts": {
+    "8": 29,
+    "9": 35,
+    "10": 26,
+    "11": 23,
+    "12": 27
+  },
+  "feeRange": [
+    150,
+    200
+  ],
+  "allRoundsZeroSum": true,
+  "allMatchesZeroSum": true,
+  "integerScores": true,
+  "originalFileUnchanged": true,
+  "adjustedMatches": 139,
+  "chartCount": 20,
+  "referenceMembers": 10,
+  "withUpperWick": 435,
+  "withLowerWick": 441,
+  "productionImported": false,
+  "relations": {
+    "method": "单圈极值归因法",
+    "members": 10,
+    "pairs": 140,
+    "eligiblePairs": 133,
+    "minSharedRounds": 1
+  }
+}

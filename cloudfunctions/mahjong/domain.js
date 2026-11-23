@@ -13,8 +13,16 @@ function changeRoom(r,a,p,u,now,token){
  else if(a==='team'){check(u===r.creator&&!r.rounds.length,'仅房主可在首圈前改战队');r.teamId=p.teamId||'';}
  else if(a==='score'||a==='edit'){check(r.players.length>=2,'至少两名玩家');check(r.version===p.version,'牌局已更新，请刷新');let ids=r.players.map(x=>x.id);if(r.fee)ids.push('table');let old;if(a==='edit'){old=r.rounds[r.rounds.length-1];check(old&&old.id===p.roundId,'只能编辑最新一圈');ids=Object.keys(old.scores);}check(p.scores&&Object.keys(p.scores).length===ids.length&&ids.every(k=>Object.prototype.hasOwnProperty.call(p.scores,k)),'分数未填全或人员已变化');ids.forEach(k=>int(p.scores[k],k==='table'?0:-1000000,1000000));check(ids.reduce((s,k)=>s+p.scores[k],0)===0,'含台版的本圈分数必须零和');if(old){old.history=old.history||[];old.history.push({scores:old.scores,operator:old.operator,time:now});old.scores=p.scores;old.operator=u;old.updatedAt=now;}else r.rounds.push({id:p.roundId,sequence:r.rounds.length+1,scores:p.scores,time:now,operator:u});totals(r);r.activity=now;}
  else if(a==='close'){int(p.multiplier,1,1000);const raw=totals(r);check(Object.values(raw).reduce((a,b)=>a+b,0)===0,'累计分含台版必须零和');const final={};Object.keys(raw).forEach(k=>{final[k]=raw[k]*p.multiplier;int(final[k],-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER);});r.status='closed';r.closedAt=now;r.settlement={raw,final,multiplier:p.multiplier,reason:p.reason||'manual'};}
- else if(a==='claim'){const x=r.players.find(x=>x.id===p.id&&!x.userId);check(x,'身份不可认领');x.claimant=u;}
- else if(a==='acceptClaim'){check(r.creator===u,'仅房主可确认');const x=r.players.find(x=>x.id===p.id);check(x&&x.claimant&&!x.userId,'请求已失效');x.userId=x.claimant;delete x.claimant;if(!r.members.includes(x.userId))r.members.push(x.userId);r.activity=now;}
+ else if(a==='claim'){const x=r.players.find(x=>x.id===p.id&&!x.userId);check(x,'身份不可认领');check(u!==r.creator,'房主已有自己的位置，不能认领其他玩家');check(!r.players.some(y=>y.userId===u&&y.id!==u),'你已认领本局的其他虚拟身份');check(!x.claimant||x.claimant===u,'该身份已有待确认申请');x.claimant=u;}
+ else if(a==='acceptClaim'||a==='repairClaim'){
+  check(r.creator===u,'仅房主可确认');const x=r.players.find(x=>x.id===p.id);check(x,'身份不存在');
+  const claimant=a==='repairClaim'?x.userId:x.claimant;check(claimant&&claimant!==r.creator,'认领身份无效');check(a==='repairClaim'||!x.userId,'请求已失效');
+  const duplicates=r.players.filter(y=>y!==x&&y.userId===claimant);check(a!=='repairClaim'||duplicates.length,'没有重复身份');check(duplicates.every(y=>y.id===claimant),'该账号已绑定其他虚拟身份，请先核对');
+  const remap=scores=>{const next=Object.assign({},scores);let has=Object.prototype.hasOwnProperty.call(next,x.id),sum=next[x.id]||0;for(const y of duplicates){if(Object.prototype.hasOwnProperty.call(next,y.id)){has=true;sum+=next[y.id];delete next[y.id];}}if(has){int(sum,-1000000,1000000);next[x.id]=sum;}return next;};
+  const mapped=r.rounds.map(round=>({scores:remap(round.scores),history:(round.history||[]).map(h=>Object.assign({},h,{scores:remap(h.scores)}))}));
+  r.identityMerges=r.identityMerges||[];r.identityMerges.push({target:x.id,removed:duplicates.map(y=>y.id),userId:claimant,operator:u,time:now,before:r.rounds.map(round=>({id:round.id,scores:round.scores,history:round.history||[]}))});
+  r.rounds.forEach((round,i)=>{round.scores=mapped[i].scores;if(round.history)round.history=mapped[i].history;});r.players=r.players.filter(y=>!duplicates.includes(y));x.userId=claimant;delete x.claimant;if(!r.members.includes(claimant))r.members.push(claimant);r.activity=now;
+ }
  else throw Error('未知操作');r.version++;r.requests.push(token);return r;
 }
 function changeTeam(t,a,p,u,now,token){check(t.status==='active','战队已解散');if(t.requests.includes(token))return t;
@@ -33,4 +41,5 @@ function changeTeam(t,a,p,u,now,token){check(t.status==='active','战队已解�
  else throw Error('未知操作');}
  t.version++;t.requests.push(token);return t;
 }
-module.exports={check,int,name,admin,totals,room,team,changeRoom,changeTeam};
+function canDiscard(r,u){return r.kind==='room'&&r.source!=='legacy'&&r.status==='active'&&r.creator===u&&r.players.length===1&&r.rounds.length===0;}
+module.exports={check,int,name,admin,totals,room,team,changeRoom,changeTeam,canDiscard};

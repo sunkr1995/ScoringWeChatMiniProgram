@@ -1,0 +1,6 @@
+{
+    "navigationBarTitleText":  "战队成员表现",
+    "usingComponents":  {
+                            "score-chart":  "/components/score-chart/score-chart"
+                        }
+}

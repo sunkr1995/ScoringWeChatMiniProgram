@@ -1,0 +1,23 @@
+<template name="analytics">
+  <view class="card">
+    <view class="section">{{analyticsIsTeam?'战队成员表现':'个人表现'}}</view>
+    <picker wx:if="{{analyticsIsTeam}}" range="{{analyticsNames}}" value="{{analyticsIndex}}" bindchange="analyticsMemberChange"><view class="input">{{analyticsName}} ▾</view></picker>
+    <view class="muted">{{analyticsScope}}</view>
+    <view class="footer-note">{{analyticsCount}}场 · {{analyticsRounds}}圈真实记录</view>
+    <view class="section">六维雷达图</view>
+    <score-chart type="radar" series="{{analyticsDimensions}}"/>
+    <view wx:if="{{12>analyticsRounds}}" class="footer-note">至少12圈真实记录才展示雷达图；历史汇总不计作真实圈数。</view>
+    <view class="footer-note">参考组：{{analyticsReference}}，其中{{analyticsReferenceCount}}人达到12圈。0–100为相对标准化分；无逆风样本或参考组同值时50仅为占位。</view>
+    <view wx:for="{{analyticsRows}}" wx:key="name" class="ledger"><view class="row"><text>{{item.symbol}} · {{item.name}}</text><text>{{item.scoreText}} / 原值 {{item.rawText}}</text></view><view class="footer-note">{{item.description}}</view><view wx:if="{{item.note}}" class="muted">{{item.note}}</view></view>
+  </view>
+  <view class="card">
+    <view class="section">{{analyticsName}} · 积分K线</view>
+    <score-chart type="kline" series="{{analyticsCandles}}"/>
+    <view class="footer-note">每根代表一场；所选范围从0开始累计，开盘为范围内此前累计、收盘为加上本场净分，影线为本场真实逐圈累计的最高/最低值（含开盘）。红色正分、绿色负分、灰色平分。点击查看明细。历史汇总仅显示实体，不虚构影线。图表使用积分，不包含台版曲线。</view>
+  </view>
+  <view class="card"><view class="section">带福之人 / 带负之人</view><view class="muted">{{analyticsScope}}</view><view class="footer-note">仅统计真实逐圈记录，共{{analyticsRelations.rounds}}圈；台版不参评。赢分圈取最大输家，输分圈取最大赢家；先按次数、再按累计分排序。归因不代表实际输赢转移。</view>
+    <view class="section">带福之人</view><view wx:for="{{analyticsRelations.blessing}}" wx:key="id" class="ledger"><view class="row"><text>{{item.name}}</text><text>{{item.blessingCount}}次 / 赢分{{item.blessingSum}}</text></view><view class="muted">同桌{{item.sharedRounds}}圈</view></view><view wx:if="{{!analyticsRelations.blessing.length}}" class="muted">暂无触发记录</view>
+    <view class="section" style="margin-top:28rpx">带负之人</view><view wx:for="{{analyticsRelations.burden}}" wx:key="id" class="ledger"><view class="row"><text>{{item.name}}</text><text>{{item.burdenCount}}次 / 输分{{item.burdenSum}}</text></view><view class="muted">同桌{{item.sharedRounds}}圈</view></view><view wx:if="{{!analyticsRelations.burden.length}}" class="muted">暂无触发记录</view>
+    <view class="footer-note">并列极值各记1次，不拆分分值；不要求非同桌基准或8圈门槛。两项可能是同一人。</view>
+  </view>
+</template>

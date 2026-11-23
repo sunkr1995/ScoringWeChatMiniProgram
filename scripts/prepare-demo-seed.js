@@ -1,0 +1,3 @@
+const fs=require('fs'),path=require('path');
+function prepare(root=path.resolve(__dirname,'..')){const source=JSON.parse(fs.readFileSync(path.join(root,'feature-dev/output/simulated-rooms.json'),'utf8'));if(!source.simulationOnly||!source.rooms.every(r=>r.source==='simulation'))throw Error('仅允许实验模拟数据');const seed={users:source.users,rooms:source.rooms};fs.writeFileSync(path.join(root,'cloudfunctions/demoData/seed.json'),JSON.stringify(seed));return {rooms:seed.rooms.length,members:seed.users.filter(u=>u.teamMember).length};}
+module.exports=prepare;if(require.main===module)console.log(prepare());

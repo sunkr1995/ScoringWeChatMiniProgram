@@ -1,0 +1,18 @@
+<template name="profilePrompt">
+  <view wx:if="{{showProfilePrompt}}" class="profile-mask" catchtouchmove="stopTap">
+    <view class="profile-dialog" catchtap="stopTap">
+      <view class="profile-heading">完善个人资料</view>
+      <view class="profile-caption">让牌友认出你，头像昵称仅用于牌局和战绩展示</view>
+      <form bindsubmit="saveProfile">
+        <button class="profile-avatar-button" open-type="chooseAvatar" bindchooseavatar="chooseAvatar" disabled="{{busy}}">
+          <image wx:if="{{profileAvatar}}" class="profile-avatar-preview" src="{{profileAvatar}}" mode="aspectFill"/>
+          <text wx:else>选择头像</text>
+        </button>
+        <input class="input" type="nickname" name="nickname" value="{{profileName}}" placeholder="点击选用微信昵称或自行填写" maxlength="20" disabled="{{busy}}"/>
+        <view wx:if="{{error}}" class="profile-error">{{error}}</view>
+        <button class="primary wide" form-type="submit" loading="{{busy}}" disabled="{{busy}}">保存并继续</button>
+        <button class="profile-later" bindtap="skipProfile" disabled="{{busy}}">稍后设置</button>
+      </form>
+    </view>
+  </view>
+</template>

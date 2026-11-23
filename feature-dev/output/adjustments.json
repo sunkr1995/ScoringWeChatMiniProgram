@@ -1,0 +1,4369 @@
+[
+  {
+    "roomId": "exp_room_0",
+    "date": "2026-01-03",
+    "originalScores": {
+      "小杨": -196,
+      "小朱": 23,
+      "小赵": -19,
+      "鸭鸭": -218
+    },
+    "oldTable": null,
+    "originalPlayerSum": -410,
+    "simulatedTable": 193,
+    "requiredPlayerAdjustment": 217,
+    "adjustment": {
+      "小杨": 54,
+      "小朱": 54,
+      "小赵": 55,
+      "鸭鸭": 54
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -142,
+      "小朱": 77,
+      "小赵": 36,
+      "鸭鸭": -164
+    }
+  },
+  {
+    "roomId": "exp_room_1",
+    "date": "2026-01-05",
+    "originalScores": {
+      "小朱": 6,
+      "五五": -87,
+      "六六": 167,
+      "泡泡": -8,
+      "甜甜": -126
+    },
+    "oldTable": null,
+    "originalPlayerSum": -48,
+    "simulatedTable": 161,
+    "requiredPlayerAdjustment": -113,
+    "adjustment": {
+      "小朱": -22,
+      "五五": -23,
+      "六六": -23,
+      "泡泡": -22,
+      "甜甜": -23
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -16,
+      "五五": -110,
+      "六六": 144,
+      "泡泡": -30,
+      "甜甜": -149
+    }
+  },
+  {
+    "roomId": "exp_room_2",
+    "date": "2026-01-07",
+    "originalScores": {
+      "小杨": -79,
+      "小朱": -163,
+      "鸭鸭": -108,
+      "五五": 148,
+      "泡泡": 13
+    },
+    "oldTable": null,
+    "originalPlayerSum": -189,
+    "simulatedTable": 166,
+    "requiredPlayerAdjustment": 23,
+    "adjustment": {
+      "小杨": 5,
+      "小朱": 4,
+      "鸭鸭": 5,
+      "五五": 5,
+      "泡泡": 4
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -74,
+      "小朱": -159,
+      "鸭鸭": -103,
+      "五五": 153,
+      "泡泡": 17
+    }
+  },
+  {
+    "roomId": "exp_room_3",
+    "date": "2026-01-12",
+    "originalScores": {
+      "小杨": 382,
+      "小朱": -259,
+      "小赵": 149,
+      "泡泡": -184,
+      "可睿97": -193
+    },
+    "oldTable": null,
+    "originalPlayerSum": -105,
+    "simulatedTable": 182,
+    "requiredPlayerAdjustment": -77,
+    "adjustment": {
+      "小杨": -15,
+      "小朱": -16,
+      "小赵": -16,
+      "泡泡": -15,
+      "可睿97": -15
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 367,
+      "小朱": -275,
+      "小赵": 133,
+      "泡泡": -199,
+      "可睿97": -208
+    }
+  },
+  {
+    "roomId": "exp_room_4",
+    "date": "2026-01-15",
+    "originalScores": {
+      "小杨": 2,
+      "小朱": -38,
+      "小赵": 5
+    },
+    "oldTable": null,
+    "originalPlayerSum": -31,
+    "simulatedTable": 151,
+    "requiredPlayerAdjustment": -120,
+    "adjustment": {
+      "小杨": -40,
+      "小朱": -40,
+      "小赵": -40
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -38,
+      "小朱": -78,
+      "小赵": -35
+    }
+  },
+  {
+    "roomId": "exp_room_5",
+    "date": "2026-01-16",
+    "originalScores": {
+      "小朱": 222,
+      "五五": -431,
+      "六六": -11
+    },
+    "oldTable": null,
+    "originalPlayerSum": -220,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": 70,
+    "adjustment": {
+      "小朱": 24,
+      "五五": 23,
+      "六六": 23
+    },
+    "simulatedPlayerTotals": {
+      "小朱": 246,
+      "五五": -408,
+      "六六": 12
+    }
+  },
+  {
+    "roomId": "exp_room_6",
+    "date": "2026-01-17",
+    "originalScores": {
+      "小杨": 405,
+      "小朱": -628,
+      "小赵": 4,
+      "鸭鸭": 4,
+      "可睿97": 4
+    },
+    "oldTable": null,
+    "originalPlayerSum": -211,
+    "simulatedTable": 186,
+    "requiredPlayerAdjustment": 25,
+    "adjustment": {
+      "小杨": 5,
+      "小朱": 5,
+      "小赵": 5,
+      "鸭鸭": 5,
+      "可睿97": 5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 410,
+      "小朱": -623,
+      "小赵": 9,
+      "鸭鸭": 9,
+      "可睿97": 9
+    }
+  },
+  {
+    "roomId": "exp_room_7",
+    "date": "2026-01-20",
+    "originalScores": {
+      "小杨": -14,
+      "小朱": -253,
+      "小赵": 53,
+      "鸭鸭": 141
+    },
+    "oldTable": null,
+    "originalPlayerSum": -73,
+    "simulatedTable": 196,
+    "requiredPlayerAdjustment": -123,
+    "adjustment": {
+      "小杨": -31,
+      "小朱": -31,
+      "小赵": -30,
+      "鸭鸭": -31
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -45,
+      "小朱": -284,
+      "小赵": 23,
+      "鸭鸭": 110
+    }
+  },
+  {
+    "roomId": "exp_room_8",
+    "date": "2026-01-23",
+    "originalScores": {
+      "小杨": 20,
+      "小朱": 82,
+      "鸭鸭": -149,
+      "五五": -272,
+      "泡泡": -133
+    },
+    "oldTable": null,
+    "originalPlayerSum": -452,
+    "simulatedTable": 194,
+    "requiredPlayerAdjustment": 258,
+    "adjustment": {
+      "小杨": 52,
+      "小朱": 52,
+      "鸭鸭": 51,
+      "五五": 52,
+      "泡泡": 51
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 72,
+      "小朱": 134,
+      "鸭鸭": -98,
+      "五五": -220,
+      "泡泡": -82
+    }
+  },
+  {
+    "roomId": "exp_room_9",
+    "date": "2026-02-03",
+    "originalScores": {
+      "小杨": -203,
+      "小朱": -32,
+      "五五": -200
+    },
+    "oldTable": null,
+    "originalPlayerSum": -435,
+    "simulatedTable": 198,
+    "requiredPlayerAdjustment": 237,
+    "adjustment": {
+      "小杨": 79,
+      "小朱": 79,
+      "五五": 79
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -124,
+      "小朱": 47,
+      "五五": -121
+    }
+  },
+  {
+    "roomId": "exp_room_10",
+    "date": "2026-02-06",
+    "originalScores": {
+      "小杨": 170,
+      "小朱": -332,
+      "鸭鸭": 291,
+      "六六": -145
+    },
+    "oldTable": null,
+    "originalPlayerSum": -16,
+    "simulatedTable": 170,
+    "requiredPlayerAdjustment": -154,
+    "adjustment": {
+      "小杨": -38,
+      "小朱": -39,
+      "鸭鸭": -38,
+      "六六": -39
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 132,
+      "小朱": -371,
+      "鸭鸭": 253,
+      "六六": -184
+    }
+  },
+  {
+    "roomId": "exp_room_11",
+    "date": "2026-02-08",
+    "originalScores": {
+      "小杨": -42,
+      "小朱": -261,
+      "五五": -73
+    },
+    "oldTable": null,
+    "originalPlayerSum": -376,
+    "simulatedTable": 164,
+    "requiredPlayerAdjustment": 212,
+    "adjustment": {
+      "小杨": 71,
+      "小朱": 70,
+      "五五": 71
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 29,
+      "小朱": -191,
+      "五五": -2
+    }
+  },
+  {
+    "roomId": "exp_room_12",
+    "date": "2026-02-10",
+    "originalScores": {
+      "小杨": -349,
+      "小朱": 626,
+      "鸭鸭": 124
+    },
+    "oldTable": null,
+    "originalPlayerSum": 401,
+    "simulatedTable": 159,
+    "requiredPlayerAdjustment": -560,
+    "adjustment": {
+      "小杨": -187,
+      "小朱": -186,
+      "鸭鸭": -187
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -536,
+      "小朱": 440,
+      "鸭鸭": -63
+    }
+  },
+  {
+    "roomId": "exp_room_13",
+    "date": "2026-02-12",
+    "originalScores": {
+      "小杨": -82,
+      "小朱": -168,
+      "小赵": -77,
+      "鸭鸭": 252,
+      "五五": -270,
+      "六六": 247,
+      "甜甜": -51
+    },
+    "oldTable": null,
+    "originalPlayerSum": -149,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": -16,
+    "adjustment": {
+      "小杨": -2,
+      "小朱": -3,
+      "小赵": -2,
+      "鸭鸭": -2,
+      "五五": -2,
+      "六六": -2,
+      "甜甜": -3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -84,
+      "小朱": -171,
+      "小赵": -79,
+      "鸭鸭": 250,
+      "五五": -272,
+      "六六": 245,
+      "甜甜": -54
+    }
+  },
+  {
+    "roomId": "exp_room_14",
+    "date": "2026-02-13",
+    "originalScores": {
+      "小杨": -114,
+      "小朱": -122,
+      "小赵": 111,
+      "鸭鸭": -172,
+      "六六": 126
+    },
+    "oldTable": null,
+    "originalPlayerSum": -171,
+    "simulatedTable": 157,
+    "requiredPlayerAdjustment": 14,
+    "adjustment": {
+      "小杨": 3,
+      "小朱": 3,
+      "小赵": 3,
+      "鸭鸭": 2,
+      "六六": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -111,
+      "小朱": -119,
+      "小赵": 114,
+      "鸭鸭": -170,
+      "六六": 129
+    }
+  },
+  {
+    "roomId": "exp_room_15",
+    "date": "2026-02-15",
+    "originalScores": {
+      "小朱": -224,
+      "五五": -327,
+      "六六": 515,
+      "堃堃": -88
+    },
+    "oldTable": null,
+    "originalPlayerSum": -124,
+    "simulatedTable": 195,
+    "requiredPlayerAdjustment": -71,
+    "adjustment": {
+      "小朱": -17,
+      "五五": -18,
+      "六六": -18,
+      "堃堃": -18
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -241,
+      "五五": -345,
+      "六六": 497,
+      "堃堃": -106
+    }
+  },
+  {
+    "roomId": "exp_room_16",
+    "date": "2026-02-22",
+    "originalScores": {
+      "小杨": 222,
+      "小朱": 2,
+      "小赵": -241,
+      "鸭鸭": -66,
+      "五五": 176,
+      "六六": -304
+    },
+    "oldTable": null,
+    "originalPlayerSum": -211,
+    "simulatedTable": 164,
+    "requiredPlayerAdjustment": 47,
+    "adjustment": {
+      "小杨": 8,
+      "小朱": 7,
+      "小赵": 8,
+      "鸭鸭": 8,
+      "五五": 8,
+      "六六": 8
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 230,
+      "小朱": 9,
+      "小赵": -233,
+      "鸭鸭": -58,
+      "五五": 184,
+      "六六": -296
+    }
+  },
+  {
+    "roomId": "exp_room_17",
+    "date": "2026-02-24",
+    "originalScores": {
+      "小杨": 48,
+      "五五": -126,
+      "六六": -160,
+      "泡泡": -214,
+      "甜甜": -165,
+      "脏脏": 448
+    },
+    "oldTable": null,
+    "originalPlayerSum": -169,
+    "simulatedTable": 175,
+    "requiredPlayerAdjustment": -6,
+    "adjustment": {
+      "小杨": -1,
+      "五五": -1,
+      "六六": -1,
+      "泡泡": -1,
+      "甜甜": -1,
+      "脏脏": -1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 47,
+      "五五": -127,
+      "六六": -161,
+      "泡泡": -215,
+      "甜甜": -166,
+      "脏脏": 447
+    }
+  },
+  {
+    "roomId": "exp_room_18",
+    "date": "2026-02-27",
+    "originalScores": {
+      "小杨": -340,
+      "小朱": -55,
+      "小赵": -387,
+      "鸭鸭": -125,
+      "五五": 637,
+      "六六": 87,
+      "泡泡": -178,
+      "可睿97": 110
+    },
+    "oldTable": null,
+    "originalPlayerSum": -251,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": 52,
+    "adjustment": {
+      "小杨": 7,
+      "小朱": 6,
+      "小赵": 7,
+      "鸭鸭": 7,
+      "五五": 6,
+      "六六": 6,
+      "泡泡": 6,
+      "可睿97": 7
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -333,
+      "小朱": -49,
+      "小赵": -380,
+      "鸭鸭": -118,
+      "五五": 643,
+      "六六": 93,
+      "泡泡": -172,
+      "可睿97": 117
+    }
+  },
+  {
+    "roomId": "exp_room_19",
+    "date": "2026-02-28",
+    "originalScores": {
+      "五五": -180,
+      "六六": 464,
+      "泡泡": -105,
+      "小孙": -268
+    },
+    "oldTable": null,
+    "originalPlayerSum": -89,
+    "simulatedTable": 159,
+    "requiredPlayerAdjustment": -70,
+    "adjustment": {
+      "五五": -18,
+      "六六": -17,
+      "泡泡": -18,
+      "小孙": -17
+    },
+    "simulatedPlayerTotals": {
+      "五五": -198,
+      "六六": 447,
+      "泡泡": -123,
+      "小孙": -285
+    }
+  },
+  {
+    "roomId": "exp_room_20",
+    "date": "2026-03-01",
+    "originalScores": {
+      "小杨": -200,
+      "五五": 399,
+      "六六": -12,
+      "泡泡": -139,
+      "甜甜": -93,
+      "小孙": 45,
+      "超超": -149
+    },
+    "oldTable": null,
+    "originalPlayerSum": -149,
+    "simulatedTable": 195,
+    "requiredPlayerAdjustment": -46,
+    "adjustment": {
+      "小杨": -7,
+      "五五": -6,
+      "六六": -6,
+      "泡泡": -7,
+      "甜甜": -7,
+      "小孙": -7,
+      "超超": -6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -207,
+      "五五": 393,
+      "六六": -18,
+      "泡泡": -146,
+      "甜甜": -100,
+      "小孙": 38,
+      "超超": -155
+    }
+  },
+  {
+    "roomId": "exp_room_21",
+    "date": "2026-03-04",
+    "originalScores": {
+      "小杨": -86,
+      "小朱": -492,
+      "鸭鸭": -549,
+      "五五": 84,
+      "六六": 1071,
+      "脏脏": -256
+    },
+    "oldTable": null,
+    "originalPlayerSum": -228,
+    "simulatedTable": 192,
+    "requiredPlayerAdjustment": 36,
+    "adjustment": {
+      "小杨": 6,
+      "小朱": 6,
+      "鸭鸭": 6,
+      "五五": 6,
+      "六六": 6,
+      "脏脏": 6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -80,
+      "小朱": -486,
+      "鸭鸭": -543,
+      "五五": 90,
+      "六六": 1077,
+      "脏脏": -250
+    }
+  },
+  {
+    "roomId": "exp_room_22",
+    "date": "2026-03-06",
+    "originalScores": {
+      "小杨": -108,
+      "小朱": -157,
+      "小赵": 143,
+      "鸭鸭": -69,
+      "五五": 337,
+      "六六": -6,
+      "泡泡": -18,
+      "甜甜": -345,
+      "脏脏": -160,
+      "堃堃": 117
+    },
+    "oldTable": null,
+    "originalPlayerSum": -266,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": 116,
+    "adjustment": {
+      "小杨": 12,
+      "小朱": 12,
+      "小赵": 12,
+      "鸭鸭": 11,
+      "五五": 11,
+      "六六": 11,
+      "泡泡": 12,
+      "甜甜": 12,
+      "脏脏": 11,
+      "堃堃": 12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -96,
+      "小朱": -145,
+      "小赵": 155,
+      "鸭鸭": -58,
+      "五五": 348,
+      "六六": 5,
+      "泡泡": -6,
+      "甜甜": -333,
+      "脏脏": -149,
+      "堃堃": 129
+    }
+  },
+  {
+    "roomId": "exp_room_23",
+    "date": "2026-03-08",
+    "originalScores": {
+      "小杨": 583,
+      "小朱": -87,
+      "鸭鸭": 444,
+      "五五": -218,
+      "六六": -141,
+      "泡泡": 9,
+      "脏脏": -405,
+      "小孙": -359
+    },
+    "oldTable": null,
+    "originalPlayerSum": -174,
+    "simulatedTable": 168,
+    "requiredPlayerAdjustment": 6,
+    "adjustment": {
+      "小杨": 1,
+      "小朱": 1,
+      "鸭鸭": 1,
+      "五五": 1,
+      "六六": 1,
+      "泡泡": 0,
+      "脏脏": 0,
+      "小孙": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 584,
+      "小朱": -86,
+      "鸭鸭": 445,
+      "五五": -217,
+      "六六": -140,
+      "泡泡": 9,
+      "脏脏": -405,
+      "小孙": -358
+    }
+  },
+  {
+    "roomId": "exp_room_24",
+    "date": "2026-03-10",
+    "originalScores": {
+      "小杨": -234,
+      "小朱": -354,
+      "小赵": 602,
+      "五五": 318,
+      "六六": 52,
+      "泡泡": -263,
+      "甜甜": -46,
+      "小孙": -230,
+      "堃堃": -39
+    },
+    "oldTable": null,
+    "originalPlayerSum": -194,
+    "simulatedTable": 198,
+    "requiredPlayerAdjustment": -4,
+    "adjustment": {
+      "小杨": -1,
+      "小朱": 0,
+      "小赵": -1,
+      "五五": 0,
+      "六六": 0,
+      "泡泡": -1,
+      "甜甜": -1,
+      "小孙": 0,
+      "堃堃": 0
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -235,
+      "小朱": -354,
+      "小赵": 601,
+      "五五": 318,
+      "六六": 52,
+      "泡泡": -264,
+      "甜甜": -47,
+      "小孙": -230,
+      "堃堃": -39
+    }
+  },
+  {
+    "roomId": "exp_room_25",
+    "date": "2026-03-11",
+    "originalScores": {
+      "小朱": -212,
+      "五五": -171,
+      "泡泡": 554,
+      "甜甜": -262
+    },
+    "oldTable": null,
+    "originalPlayerSum": -91,
+    "simulatedTable": 157,
+    "requiredPlayerAdjustment": -66,
+    "adjustment": {
+      "小朱": -16,
+      "五五": -17,
+      "泡泡": -16,
+      "甜甜": -17
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -228,
+      "五五": -188,
+      "泡泡": 538,
+      "甜甜": -279
+    }
+  },
+  {
+    "roomId": "exp_room_26",
+    "date": "2026-03-12",
+    "originalScores": {
+      "小朱": 45,
+      "五五": 96,
+      "六六": -102,
+      "泡泡": 41,
+      "脏脏": -162,
+      "堃堃": 8
+    },
+    "oldTable": null,
+    "originalPlayerSum": -74,
+    "simulatedTable": 183,
+    "requiredPlayerAdjustment": -109,
+    "adjustment": {
+      "小朱": -19,
+      "五五": -18,
+      "六六": -18,
+      "泡泡": -18,
+      "脏脏": -18,
+      "堃堃": -18
+    },
+    "simulatedPlayerTotals": {
+      "小朱": 26,
+      "五五": 78,
+      "六六": -120,
+      "泡泡": 23,
+      "脏脏": -180,
+      "堃堃": -10
+    }
+  },
+  {
+    "roomId": "exp_room_27",
+    "date": "2026-03-13",
+    "originalScores": {
+      "小杨": -287,
+      "五五": -130,
+      "六六": 366,
+      "泡泡": -196,
+      "洋洋": 172
+    },
+    "oldTable": null,
+    "originalPlayerSum": -75,
+    "simulatedTable": 196,
+    "requiredPlayerAdjustment": -121,
+    "adjustment": {
+      "小杨": -25,
+      "五五": -24,
+      "六六": -24,
+      "泡泡": -24,
+      "洋洋": -24
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -312,
+      "五五": -154,
+      "六六": 342,
+      "泡泡": -220,
+      "洋洋": 148
+    }
+  },
+  {
+    "roomId": "exp_room_28",
+    "date": "2026-03-15",
+    "originalScores": {
+      "小杨": 31,
+      "小朱": 45,
+      "鸭鸭": -192,
+      "五五": -26,
+      "六六": -359,
+      "甜甜": 150,
+      "脏脏": 228
+    },
+    "oldTable": null,
+    "originalPlayerSum": -123,
+    "simulatedTable": 195,
+    "requiredPlayerAdjustment": -72,
+    "adjustment": {
+      "小杨": -10,
+      "小朱": -10,
+      "鸭鸭": -10,
+      "五五": -11,
+      "六六": -10,
+      "甜甜": -11,
+      "脏脏": -10
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 21,
+      "小朱": 35,
+      "鸭鸭": -202,
+      "五五": -37,
+      "六六": -369,
+      "甜甜": 139,
+      "脏脏": 218
+    }
+  },
+  {
+    "roomId": "exp_room_29",
+    "date": "2026-03-16",
+    "originalScores": {
+      "小杨": 494,
+      "小朱": -350,
+      "小赵": -23,
+      "六六": -228,
+      "泡泡": 135,
+      "甜甜": -169
+    },
+    "oldTable": null,
+    "originalPlayerSum": -141,
+    "simulatedTable": 172,
+    "requiredPlayerAdjustment": -31,
+    "adjustment": {
+      "小杨": -5,
+      "小朱": -5,
+      "小赵": -6,
+      "六六": -5,
+      "泡泡": -5,
+      "甜甜": -5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 489,
+      "小朱": -355,
+      "小赵": -29,
+      "六六": -233,
+      "泡泡": 130,
+      "甜甜": -174
+    }
+  },
+  {
+    "roomId": "exp_room_30",
+    "date": "2026-03-17",
+    "originalScores": {
+      "小朱": -69,
+      "五五": 36,
+      "六六": 155,
+      "泡泡": -85,
+      "堃堃": -182
+    },
+    "oldTable": null,
+    "originalPlayerSum": -145,
+    "simulatedTable": 166,
+    "requiredPlayerAdjustment": -21,
+    "adjustment": {
+      "小朱": -4,
+      "五五": -4,
+      "六六": -4,
+      "泡泡": -5,
+      "堃堃": -4
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -73,
+      "五五": 32,
+      "六六": 151,
+      "泡泡": -90,
+      "堃堃": -186
+    }
+  },
+  {
+    "roomId": "exp_room_31",
+    "date": "2026-03-19",
+    "originalScores": {
+      "小杨": 128,
+      "小朱": -38,
+      "小赵": 290,
+      "五五": -269,
+      "六六": -251,
+      "甜甜": 163,
+      "脏脏": -214
+    },
+    "oldTable": null,
+    "originalPlayerSum": -191,
+    "simulatedTable": 164,
+    "requiredPlayerAdjustment": 27,
+    "adjustment": {
+      "小杨": 4,
+      "小朱": 3,
+      "小赵": 4,
+      "五五": 4,
+      "六六": 4,
+      "甜甜": 4,
+      "脏脏": 4
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 132,
+      "小朱": -35,
+      "小赵": 294,
+      "五五": -265,
+      "六六": -247,
+      "甜甜": 167,
+      "脏脏": -210
+    }
+  },
+  {
+    "roomId": "exp_room_32",
+    "date": "2026-03-21",
+    "originalScores": {
+      "小杨": -192,
+      "小赵": -83,
+      "鸭鸭": -230,
+      "五五": 484,
+      "六六": -1,
+      "泡泡": 68,
+      "可睿97": -252
+    },
+    "oldTable": null,
+    "originalPlayerSum": -206,
+    "simulatedTable": 187,
+    "requiredPlayerAdjustment": 19,
+    "adjustment": {
+      "小杨": 3,
+      "小赵": 3,
+      "鸭鸭": 3,
+      "五五": 3,
+      "六六": 2,
+      "泡泡": 2,
+      "可睿97": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -189,
+      "小赵": -80,
+      "鸭鸭": -227,
+      "五五": 487,
+      "六六": 1,
+      "泡泡": 70,
+      "可睿97": -249
+    }
+  },
+  {
+    "roomId": "exp_room_33",
+    "date": "2026-03-24",
+    "originalScores": {
+      "小杨": -320,
+      "鸭鸭": 36,
+      "五五": 533,
+      "六六": -36,
+      "泡泡": 25,
+      "甜甜": -444,
+      "堃堃": -17,
+      "可睿97": 88,
+      "超超": -76
+    },
+    "oldTable": null,
+    "originalPlayerSum": -211,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": 12,
+    "adjustment": {
+      "小杨": 2,
+      "鸭鸭": 2,
+      "五五": 1,
+      "六六": 1,
+      "泡泡": 1,
+      "甜甜": 1,
+      "堃堃": 1,
+      "可睿97": 1,
+      "超超": 2
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -318,
+      "鸭鸭": 38,
+      "五五": 534,
+      "六六": -35,
+      "泡泡": 26,
+      "甜甜": -443,
+      "堃堃": -16,
+      "可睿97": 89,
+      "超超": -74
+    }
+  },
+  {
+    "roomId": "exp_room_34",
+    "date": "2026-03-26",
+    "originalScores": {
+      "小杨": -440,
+      "小朱": 676,
+      "小赵": 25,
+      "鸭鸭": -128,
+      "五五": -359,
+      "六六": 81
+    },
+    "oldTable": null,
+    "originalPlayerSum": -145,
+    "simulatedTable": 170,
+    "requiredPlayerAdjustment": -25,
+    "adjustment": {
+      "小杨": -4,
+      "小朱": -5,
+      "小赵": -4,
+      "鸭鸭": -4,
+      "五五": -4,
+      "六六": -4
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -444,
+      "小朱": 671,
+      "小赵": 21,
+      "鸭鸭": -132,
+      "五五": -363,
+      "六六": 77
+    }
+  },
+  {
+    "roomId": "exp_room_35",
+    "date": "2026-03-27",
+    "originalScores": {
+      "小杨": 155,
+      "小朱": -405,
+      "五五": -394,
+      "六六": 53,
+      "泡泡": 4,
+      "脏脏": 408
+    },
+    "oldTable": null,
+    "originalPlayerSum": -179,
+    "simulatedTable": 166,
+    "requiredPlayerAdjustment": 13,
+    "adjustment": {
+      "小杨": 3,
+      "小朱": 2,
+      "五五": 2,
+      "六六": 2,
+      "泡泡": 2,
+      "脏脏": 2
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 158,
+      "小朱": -403,
+      "五五": -392,
+      "六六": 55,
+      "泡泡": 6,
+      "脏脏": 410
+    }
+  },
+  {
+    "roomId": "exp_room_36",
+    "date": "2026-03-28",
+    "originalScores": {
+      "小杨": 322,
+      "小朱": -192,
+      "小赵": -295,
+      "鸭鸭": 242,
+      "五五": 55,
+      "六六": -357
+    },
+    "oldTable": null,
+    "originalPlayerSum": -225,
+    "simulatedTable": 166,
+    "requiredPlayerAdjustment": 59,
+    "adjustment": {
+      "小杨": 10,
+      "小朱": 9,
+      "小赵": 10,
+      "鸭鸭": 10,
+      "五五": 10,
+      "六六": 10
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 332,
+      "小朱": -183,
+      "小赵": -285,
+      "鸭鸭": 252,
+      "五五": 65,
+      "六六": -347
+    }
+  },
+  {
+    "roomId": "exp_room_37",
+    "date": "2026-03-31",
+    "originalScores": {
+      "小杨": -148,
+      "小朱": 14,
+      "小赵": -263,
+      "鸭鸭": 2,
+      "五五": 190,
+      "六六": 186,
+      "泡泡": -395,
+      "甜甜": 158
+    },
+    "oldTable": null,
+    "originalPlayerSum": -256,
+    "simulatedTable": 160,
+    "requiredPlayerAdjustment": 96,
+    "adjustment": {
+      "小杨": 12,
+      "小朱": 12,
+      "小赵": 12,
+      "鸭鸭": 12,
+      "五五": 12,
+      "六六": 12,
+      "泡泡": 12,
+      "甜甜": 12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -136,
+      "小朱": 26,
+      "小赵": -251,
+      "鸭鸭": 14,
+      "五五": 202,
+      "六六": 198,
+      "泡泡": -383,
+      "甜甜": 170
+    }
+  },
+  {
+    "roomId": "exp_room_38",
+    "date": "2026-04-01",
+    "originalScores": {
+      "小杨": -130,
+      "小朱": 83,
+      "鸭鸭": -167,
+      "五五": -157,
+      "六六": 890,
+      "泡泡": -288,
+      "甜甜": -487,
+      "脏脏": 34
+    },
+    "oldTable": null,
+    "originalPlayerSum": -222,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": 72,
+    "adjustment": {
+      "小杨": 9,
+      "小朱": 9,
+      "鸭鸭": 9,
+      "五五": 9,
+      "六六": 9,
+      "泡泡": 9,
+      "甜甜": 9,
+      "脏脏": 9
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -121,
+      "小朱": 92,
+      "鸭鸭": -158,
+      "五五": -148,
+      "六六": 899,
+      "泡泡": -279,
+      "甜甜": -478,
+      "脏脏": 43
+    }
+  },
+  {
+    "roomId": "exp_room_39",
+    "date": "2026-04-03",
+    "originalScores": {
+      "小杨": 329,
+      "小朱": -163,
+      "鸭鸭": -37,
+      "五五": -28,
+      "六六": -278,
+      "堃堃": 24
+    },
+    "oldTable": null,
+    "originalPlayerSum": -153,
+    "simulatedTable": 151,
+    "requiredPlayerAdjustment": 2,
+    "adjustment": {
+      "小杨": 0,
+      "小朱": 1,
+      "鸭鸭": 0,
+      "五五": 1,
+      "六六": 0,
+      "堃堃": 0
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 329,
+      "小朱": -162,
+      "鸭鸭": -37,
+      "五五": -27,
+      "六六": -278,
+      "堃堃": 24
+    }
+  },
+  {
+    "roomId": "exp_room_40",
+    "date": "2026-04-07",
+    "originalScores": {
+      "小杨": -227,
+      "小朱": 329,
+      "五五": 122,
+      "六六": -198,
+      "泡泡": -149,
+      "甜甜": -33
+    },
+    "oldTable": null,
+    "originalPlayerSum": -156,
+    "simulatedTable": 191,
+    "requiredPlayerAdjustment": -35,
+    "adjustment": {
+      "小杨": -6,
+      "小朱": -5,
+      "五五": -6,
+      "六六": -6,
+      "泡泡": -6,
+      "甜甜": -6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -233,
+      "小朱": 324,
+      "五五": 116,
+      "六六": -204,
+      "泡泡": -155,
+      "甜甜": -39
+    }
+  },
+  {
+    "roomId": "exp_room_41",
+    "date": "2026-04-10",
+    "originalScores": {
+      "小杨": -258,
+      "小朱": -206,
+      "鸭鸭": -286,
+      "五五": 269,
+      "六六": 587,
+      "泡泡": -286,
+      "小孙": 40,
+      "堃堃": -81
+    },
+    "oldTable": null,
+    "originalPlayerSum": -221,
+    "simulatedTable": 191,
+    "requiredPlayerAdjustment": 30,
+    "adjustment": {
+      "小杨": 4,
+      "小朱": 4,
+      "鸭鸭": 3,
+      "五五": 4,
+      "六六": 4,
+      "泡泡": 3,
+      "小孙": 4,
+      "堃堃": 4
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -254,
+      "小朱": -202,
+      "鸭鸭": -283,
+      "五五": 273,
+      "六六": 591,
+      "泡泡": -283,
+      "小孙": 44,
+      "堃堃": -77
+    }
+  },
+  {
+    "roomId": "exp_room_42",
+    "date": "2026-04-11",
+    "originalScores": {
+      "小杨": -43,
+      "小朱": 25,
+      "小赵": -503,
+      "鸭鸭": 60,
+      "五五": 239,
+      "六六": 255,
+      "堃堃": -299
+    },
+    "oldTable": null,
+    "originalPlayerSum": -266,
+    "simulatedTable": 152,
+    "requiredPlayerAdjustment": 114,
+    "adjustment": {
+      "小杨": 16,
+      "小朱": 16,
+      "小赵": 17,
+      "鸭鸭": 17,
+      "五五": 16,
+      "六六": 16,
+      "堃堃": 16
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -27,
+      "小朱": 41,
+      "小赵": -486,
+      "鸭鸭": 77,
+      "五五": 255,
+      "六六": 271,
+      "堃堃": -283
+    }
+  },
+  {
+    "roomId": "exp_room_43",
+    "date": "2026-04-13",
+    "originalScores": {
+      "小杨": -274,
+      "小朱": -27,
+      "鸭鸭": 14,
+      "六六": 28,
+      "泡泡": -43,
+      "堃堃": 108,
+      "甜妈": 89
+    },
+    "oldTable": null,
+    "originalPlayerSum": -105,
+    "simulatedTable": 167,
+    "requiredPlayerAdjustment": -62,
+    "adjustment": {
+      "小杨": -9,
+      "小朱": -9,
+      "鸭鸭": -9,
+      "六六": -8,
+      "泡泡": -9,
+      "堃堃": -9,
+      "甜妈": -9
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -283,
+      "小朱": -36,
+      "鸭鸭": 5,
+      "六六": 20,
+      "泡泡": -52,
+      "堃堃": 99,
+      "甜妈": 80
+    }
+  },
+  {
+    "roomId": "exp_room_44",
+    "date": "2026-04-14",
+    "originalScores": {
+      "小朱": -9,
+      "鸭鸭": 192,
+      "五五": -163,
+      "六六": -342,
+      "泡泡": 210,
+      "甜甜": 334,
+      "堃堃": -279,
+      "超超": -102
+    },
+    "oldTable": null,
+    "originalPlayerSum": -159,
+    "simulatedTable": 189,
+    "requiredPlayerAdjustment": -30,
+    "adjustment": {
+      "小朱": -4,
+      "鸭鸭": -3,
+      "五五": -4,
+      "六六": -4,
+      "泡泡": -3,
+      "甜甜": -4,
+      "堃堃": -4,
+      "超超": -4
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -13,
+      "鸭鸭": 189,
+      "五五": -167,
+      "六六": -346,
+      "泡泡": 207,
+      "甜甜": 330,
+      "堃堃": -283,
+      "超超": -106
+    }
+  },
+  {
+    "roomId": "exp_room_45",
+    "date": "2026-04-15",
+    "originalScores": {
+      "小杨": 22,
+      "小朱": -125,
+      "五五": 176,
+      "泡泡": -169,
+      "甜甜": -9
+    },
+    "oldTable": null,
+    "originalPlayerSum": -105,
+    "simulatedTable": 174,
+    "requiredPlayerAdjustment": -69,
+    "adjustment": {
+      "小杨": -14,
+      "小朱": -14,
+      "五五": -14,
+      "泡泡": -13,
+      "甜甜": -14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 8,
+      "小朱": -139,
+      "五五": 162,
+      "泡泡": -182,
+      "甜甜": -23
+    }
+  },
+  {
+    "roomId": "exp_room_46",
+    "date": "2026-04-18",
+    "originalScores": {
+      "小杨": 128,
+      "小朱": -148,
+      "鸭鸭": 43,
+      "五五": -186,
+      "六六": -156,
+      "甜妈": 215
+    },
+    "oldTable": null,
+    "originalPlayerSum": -104,
+    "simulatedTable": 176,
+    "requiredPlayerAdjustment": -72,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -12,
+      "鸭鸭": -12,
+      "五五": -12,
+      "六六": -12,
+      "甜妈": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 116,
+      "小朱": -160,
+      "鸭鸭": 31,
+      "五五": -198,
+      "六六": -168,
+      "甜妈": 203
+    }
+  },
+  {
+    "roomId": "exp_room_47",
+    "date": "2026-04-19",
+    "originalScores": {
+      "小杨": 44,
+      "小朱": -52,
+      "鸭鸭": 35,
+      "五五": 79,
+      "六六": -118,
+      "甜甜": -124,
+      "台版": 9598
+    },
+    "oldTable": 9598,
+    "originalPlayerSum": -136,
+    "simulatedTable": 170,
+    "requiredPlayerAdjustment": -34,
+    "adjustment": {
+      "小杨": -6,
+      "小朱": -5,
+      "鸭鸭": -6,
+      "五五": -6,
+      "六六": -6,
+      "甜甜": -5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 38,
+      "小朱": -57,
+      "鸭鸭": 29,
+      "五五": 73,
+      "六六": -124,
+      "甜甜": -129
+    }
+  },
+  {
+    "roomId": "exp_room_48",
+    "date": "2026-04-20",
+    "originalScores": {
+      "小朱": 78,
+      "五五": -44,
+      "泡泡": -148,
+      "甜甜": 137,
+      "台版": -45,
+      "超超": -118
+    },
+    "oldTable": -45,
+    "originalPlayerSum": -95,
+    "simulatedTable": 195,
+    "requiredPlayerAdjustment": -100,
+    "adjustment": {
+      "小朱": -20,
+      "五五": -20,
+      "泡泡": -20,
+      "甜甜": -20,
+      "超超": -20
+    },
+    "simulatedPlayerTotals": {
+      "小朱": 58,
+      "五五": -64,
+      "泡泡": -168,
+      "甜甜": 117,
+      "超超": -138
+    }
+  },
+  {
+    "roomId": "exp_room_49",
+    "date": "2026-04-21",
+    "originalScores": {
+      "小杨": -305,
+      "鸭鸭": -20,
+      "五五": 11,
+      "六六": 5,
+      "小孙": 185,
+      "台版": 192
+    },
+    "oldTable": 192,
+    "originalPlayerSum": -124,
+    "simulatedTable": 181,
+    "requiredPlayerAdjustment": -57,
+    "adjustment": {
+      "小杨": -11,
+      "鸭鸭": -12,
+      "五五": -11,
+      "六六": -11,
+      "小孙": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -316,
+      "鸭鸭": -32,
+      "五五": 0,
+      "六六": -6,
+      "小孙": 173
+    }
+  },
+  {
+    "roomId": "exp_room_50",
+    "date": "2026-04-24",
+    "originalScores": {
+      "小杨": 108,
+      "小朱": -91,
+      "鸭鸭": 240,
+      "五五": -307,
+      "六六": -204,
+      "甜甜": 112,
+      "台版": 310
+    },
+    "oldTable": 310,
+    "originalPlayerSum": -142,
+    "simulatedTable": 152,
+    "requiredPlayerAdjustment": -10,
+    "adjustment": {
+      "小杨": -2,
+      "小朱": -2,
+      "鸭鸭": -2,
+      "五五": -1,
+      "六六": -2,
+      "甜甜": -1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 106,
+      "小朱": -93,
+      "鸭鸭": 238,
+      "五五": -308,
+      "六六": -206,
+      "甜甜": 111
+    }
+  },
+  {
+    "roomId": "exp_room_51",
+    "date": "2026-04-25",
+    "originalScores": {
+      "小杨": 127,
+      "五五": -365,
+      "六六": 161,
+      "小孙": -34,
+      "台版": 15
+    },
+    "oldTable": 15,
+    "originalPlayerSum": -111,
+    "simulatedTable": 198,
+    "requiredPlayerAdjustment": -87,
+    "adjustment": {
+      "小杨": -22,
+      "五五": -22,
+      "六六": -22,
+      "小孙": -21
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 105,
+      "五五": -387,
+      "六六": 139,
+      "小孙": -55
+    }
+  },
+  {
+    "roomId": "exp_room_52",
+    "date": "2026-05-11",
+    "originalScores": {
+      "小杨": 272,
+      "小朱": 370,
+      "小赵": -135,
+      "鸭鸭": -104,
+      "五五": -299,
+      "六六": -76,
+      "泡泡": 170,
+      "甜甜": -338,
+      "台版": 176,
+      "超超": -30
+    },
+    "oldTable": 176,
+    "originalPlayerSum": -170,
+    "simulatedTable": 190,
+    "requiredPlayerAdjustment": -20,
+    "adjustment": {
+      "小杨": -2,
+      "小朱": -3,
+      "小赵": -2,
+      "鸭鸭": -3,
+      "五五": -2,
+      "六六": -2,
+      "泡泡": -2,
+      "甜甜": -2,
+      "超超": -2
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 270,
+      "小朱": 367,
+      "小赵": -137,
+      "鸭鸭": -107,
+      "五五": -301,
+      "六六": -78,
+      "泡泡": 168,
+      "甜甜": -340,
+      "超超": -32
+    }
+  },
+  {
+    "roomId": "exp_room_53",
+    "date": "2026-05-14",
+    "originalScores": {
+      "小杨": 52,
+      "小朱": -562,
+      "鸭鸭": 600,
+      "五五": 23,
+      "六六": -274,
+      "泡泡": 46,
+      "甜甜": -81,
+      "台版": 60
+    },
+    "oldTable": 60,
+    "originalPlayerSum": -196,
+    "simulatedTable": 175,
+    "requiredPlayerAdjustment": 21,
+    "adjustment": {
+      "小杨": 3,
+      "小朱": 3,
+      "鸭鸭": 3,
+      "五五": 3,
+      "六六": 3,
+      "泡泡": 3,
+      "甜甜": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 55,
+      "小朱": -559,
+      "鸭鸭": 603,
+      "五五": 26,
+      "六六": -271,
+      "泡泡": 49,
+      "甜甜": -78
+    }
+  },
+  {
+    "roomId": "exp_room_54",
+    "date": "2026-05-16",
+    "originalScores": {
+      "小杨": 194,
+      "小朱": -265,
+      "五五": 21,
+      "甜甜": -12,
+      "甜妈": -88,
+      "台版": 106
+    },
+    "oldTable": 106,
+    "originalPlayerSum": -150,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": -13,
+    "adjustment": {
+      "小杨": -3,
+      "小朱": -2,
+      "五五": -3,
+      "甜甜": -2,
+      "甜妈": -3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 191,
+      "小朱": -267,
+      "五五": 18,
+      "甜甜": -14,
+      "甜妈": -91
+    }
+  },
+  {
+    "roomId": "exp_room_55",
+    "date": "2026-05-17",
+    "originalScores": {
+      "小杨": 15,
+      "鸭鸭": -235,
+      "五五": 176,
+      "六六": 88,
+      "泡泡": -161,
+      "甜甜": 206,
+      "小孙": -280,
+      "台版": 295
+    },
+    "oldTable": 295,
+    "originalPlayerSum": -191,
+    "simulatedTable": 172,
+    "requiredPlayerAdjustment": 19,
+    "adjustment": {
+      "小杨": 2,
+      "鸭鸭": 2,
+      "五五": 3,
+      "六六": 3,
+      "泡泡": 3,
+      "甜甜": 3,
+      "小孙": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 17,
+      "鸭鸭": -233,
+      "五五": 179,
+      "六六": 91,
+      "泡泡": -158,
+      "甜甜": 209,
+      "小孙": -277
+    }
+  },
+  {
+    "roomId": "exp_room_56",
+    "date": "2026-05-18",
+    "originalScores": {
+      "五五": -185,
+      "泡泡": -209,
+      "甜甜": -71,
+      "台版": 120,
+      "超超": 365
+    },
+    "oldTable": 120,
+    "originalPlayerSum": -100,
+    "simulatedTable": 178,
+    "requiredPlayerAdjustment": -78,
+    "adjustment": {
+      "五五": -20,
+      "泡泡": -20,
+      "甜甜": -19,
+      "超超": -19
+    },
+    "simulatedPlayerTotals": {
+      "五五": -205,
+      "泡泡": -229,
+      "甜甜": -90,
+      "超超": 346
+    }
+  },
+  {
+    "roomId": "exp_room_57",
+    "date": "2026-05-19",
+    "originalScores": {
+      "小杨": -334,
+      "小朱": 231,
+      "鸭鸭": -29,
+      "泡泡": 44,
+      "甜甜": -54,
+      "台版": 193,
+      "超超": 2
+    },
+    "oldTable": 193,
+    "originalPlayerSum": -140,
+    "simulatedTable": 190,
+    "requiredPlayerAdjustment": -50,
+    "adjustment": {
+      "小杨": -8,
+      "小朱": -9,
+      "鸭鸭": -8,
+      "泡泡": -8,
+      "甜甜": -9,
+      "超超": -8
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -342,
+      "小朱": 222,
+      "鸭鸭": -37,
+      "泡泡": 36,
+      "甜甜": -63,
+      "超超": -6
+    }
+  },
+  {
+    "roomId": "exp_room_58",
+    "date": "2026-05-20",
+    "originalScores": {
+      "小杨": 103,
+      "泡泡": 118,
+      "甜甜": -231,
+      "台版": 96,
+      "超超": -59
+    },
+    "oldTable": 96,
+    "originalPlayerSum": -69,
+    "simulatedTable": 153,
+    "requiredPlayerAdjustment": -84,
+    "adjustment": {
+      "小杨": -21,
+      "泡泡": -21,
+      "甜甜": -21,
+      "超超": -21
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 82,
+      "泡泡": 97,
+      "甜甜": -252,
+      "超超": -80
+    }
+  },
+  {
+    "roomId": "exp_room_59",
+    "date": "2026-05-22",
+    "originalScores": {
+      "小杨": -265,
+      "小朱": 382,
+      "鸭鸭": 57,
+      "五五": 241,
+      "六六": 27,
+      "泡泡": -312,
+      "小孙": -160,
+      "甜妈": -134,
+      "台版": -1345
+    },
+    "oldTable": -1345,
+    "originalPlayerSum": -164,
+    "simulatedTable": 188,
+    "requiredPlayerAdjustment": -24,
+    "adjustment": {
+      "小杨": -3,
+      "小朱": -3,
+      "鸭鸭": -3,
+      "五五": -3,
+      "六六": -3,
+      "泡泡": -3,
+      "小孙": -3,
+      "甜妈": -3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -268,
+      "小朱": 379,
+      "鸭鸭": 54,
+      "五五": 238,
+      "六六": 24,
+      "泡泡": -315,
+      "小孙": -163,
+      "甜妈": -137
+    }
+  },
+  {
+    "roomId": "exp_room_60",
+    "date": "2026-05-24",
+    "originalScores": {
+      "小杨": -305,
+      "小朱": 181,
+      "小赵": 372,
+      "鸭鸭": 136,
+      "五五": 36,
+      "六六": -179,
+      "甜妈": -393,
+      "台版": 260
+    },
+    "oldTable": 260,
+    "originalPlayerSum": -152,
+    "simulatedTable": 171,
+    "requiredPlayerAdjustment": -19,
+    "adjustment": {
+      "小杨": -3,
+      "小朱": -2,
+      "小赵": -3,
+      "鸭鸭": -3,
+      "五五": -3,
+      "六六": -2,
+      "甜妈": -3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -308,
+      "小朱": 179,
+      "小赵": 369,
+      "鸭鸭": 133,
+      "五五": 33,
+      "六六": -181,
+      "甜妈": -396
+    }
+  },
+  {
+    "roomId": "exp_room_61",
+    "date": "2026-05-28",
+    "originalScores": {
+      "小杨": -333,
+      "小朱": 243,
+      "五五": 175,
+      "六六": -282,
+      "堃堃": 100,
+      "台版": 285
+    },
+    "oldTable": 285,
+    "originalPlayerSum": -97,
+    "simulatedTable": 196,
+    "requiredPlayerAdjustment": -99,
+    "adjustment": {
+      "小杨": -20,
+      "小朱": -20,
+      "五五": -19,
+      "六六": -20,
+      "堃堃": -20
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -353,
+      "小朱": 223,
+      "五五": 156,
+      "六六": -302,
+      "堃堃": 80
+    }
+  },
+  {
+    "roomId": "exp_room_62",
+    "date": "2026-05-29",
+    "originalScores": {
+      "小杨": 76,
+      "鸭鸭": 1,
+      "五五": -306,
+      "六六": 141,
+      "泡泡": -141,
+      "堃堃": 94,
+      "甜妈": -3,
+      "台版": 71
+    },
+    "oldTable": 71,
+    "originalPlayerSum": -138,
+    "simulatedTable": 152,
+    "requiredPlayerAdjustment": -14,
+    "adjustment": {
+      "小杨": -2,
+      "鸭鸭": -2,
+      "五五": -2,
+      "六六": -2,
+      "泡泡": -2,
+      "堃堃": -2,
+      "甜妈": -2
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 74,
+      "鸭鸭": -1,
+      "五五": -308,
+      "六六": 139,
+      "泡泡": -143,
+      "堃堃": 92,
+      "甜妈": -5
+    }
+  },
+  {
+    "roomId": "exp_room_63",
+    "date": "2026-06-02",
+    "originalScores": {
+      "小杨": 238,
+      "小朱": -773,
+      "鸭鸭": -112,
+      "五五": 284,
+      "六六": -148,
+      "泡泡": 326,
+      "甜甜": 64,
+      "台版": 349,
+      "超超": -66
+    },
+    "oldTable": 349,
+    "originalPlayerSum": -187,
+    "simulatedTable": 176,
+    "requiredPlayerAdjustment": 11,
+    "adjustment": {
+      "小杨": 1,
+      "小朱": 2,
+      "鸭鸭": 2,
+      "五五": 1,
+      "六六": 2,
+      "泡泡": 1,
+      "甜甜": 1,
+      "超超": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 239,
+      "小朱": -771,
+      "鸭鸭": -110,
+      "五五": 285,
+      "六六": -146,
+      "泡泡": 327,
+      "甜甜": 65,
+      "超超": -65
+    }
+  },
+  {
+    "roomId": "exp_room_64",
+    "date": "2026-06-03",
+    "originalScores": {
+      "小杨": 66,
+      "小朱": -151,
+      "小赵": 115,
+      "五五": 21,
+      "泡泡": -82,
+      "台版": -85,
+      "超超": -62
+    },
+    "oldTable": -85,
+    "originalPlayerSum": -93,
+    "simulatedTable": 191,
+    "requiredPlayerAdjustment": -98,
+    "adjustment": {
+      "小杨": -16,
+      "小朱": -17,
+      "小赵": -16,
+      "五五": -16,
+      "泡泡": -16,
+      "超超": -17
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 50,
+      "小朱": -168,
+      "小赵": 99,
+      "五五": 5,
+      "泡泡": -98,
+      "超超": -79
+    }
+  },
+  {
+    "roomId": "exp_room_65",
+    "date": "2026-06-04",
+    "originalScores": {
+      "小杨": -32,
+      "小朱": 212,
+      "五五": 515,
+      "六六": -320,
+      "台版": 211,
+      "超超": -547
+    },
+    "oldTable": 211,
+    "originalPlayerSum": -172,
+    "simulatedTable": 172,
+    "requiredPlayerAdjustment": 0,
+    "adjustment": {
+      "小杨": 0,
+      "小朱": 0,
+      "五五": 0,
+      "六六": 0,
+      "超超": 0
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -32,
+      "小朱": 212,
+      "五五": 515,
+      "六六": -320,
+      "超超": -547
+    }
+  },
+  {
+    "roomId": "exp_room_66",
+    "date": "2026-06-09",
+    "originalScores": {
+      "小杨": -108,
+      "小朱": -57,
+      "五五": -76,
+      "泡泡": 154,
+      "台版": -765
+    },
+    "oldTable": -765,
+    "originalPlayerSum": -87,
+    "simulatedTable": 159,
+    "requiredPlayerAdjustment": -72,
+    "adjustment": {
+      "小杨": -18,
+      "小朱": -18,
+      "五五": -18,
+      "泡泡": -18
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -126,
+      "小朱": -75,
+      "五五": -94,
+      "泡泡": 136
+    }
+  },
+  {
+    "roomId": "exp_room_67",
+    "date": "2026-06-11",
+    "originalScores": {
+      "小杨": -35,
+      "小朱": -26,
+      "五五": 144,
+      "泡泡": 225,
+      "甜甜": -445,
+      "台版": 94
+    },
+    "oldTable": 94,
+    "originalPlayerSum": -137,
+    "simulatedTable": 191,
+    "requiredPlayerAdjustment": -54,
+    "adjustment": {
+      "小杨": -11,
+      "小朱": -11,
+      "五五": -11,
+      "泡泡": -10,
+      "甜甜": -11
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -46,
+      "小朱": -37,
+      "五五": 133,
+      "泡泡": 215,
+      "甜甜": -456
+    }
+  },
+  {
+    "roomId": "exp_room_68",
+    "date": "2026-06-17",
+    "originalScores": {
+      "小杨": -309,
+      "五五": -152,
+      "六六": 781,
+      "台版": 437
+    },
+    "oldTable": 437,
+    "originalPlayerSum": 320,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": -470,
+    "adjustment": {
+      "小杨": -157,
+      "五五": -157,
+      "六六": -156
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -466,
+      "五五": -309,
+      "六六": 625
+    }
+  },
+  {
+    "roomId": "exp_room_69",
+    "date": "2026-06-18",
+    "originalScores": {
+      "小杨": 41,
+      "小朱": 48,
+      "小赵": -309,
+      "鸭鸭": -209,
+      "五五": 44,
+      "六六": 296,
+      "甜甜": -52,
+      "台版": -919
+    },
+    "oldTable": -919,
+    "originalPlayerSum": -141,
+    "simulatedTable": 176,
+    "requiredPlayerAdjustment": -35,
+    "adjustment": {
+      "小杨": -5,
+      "小朱": -5,
+      "小赵": -5,
+      "鸭鸭": -5,
+      "五五": -5,
+      "六六": -5,
+      "甜甜": -5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 36,
+      "小朱": 43,
+      "小赵": -314,
+      "鸭鸭": -214,
+      "五五": 39,
+      "六六": 291,
+      "甜甜": -57
+    }
+  },
+  {
+    "roomId": "exp_room_70",
+    "date": "2026-06-23",
+    "originalScores": {
+      "小杨": 114,
+      "小朱": -40,
+      "鸭鸭": 36,
+      "五五": -561,
+      "六六": 291,
+      "台版": 335
+    },
+    "oldTable": 335,
+    "originalPlayerSum": -160,
+    "simulatedTable": 162,
+    "requiredPlayerAdjustment": -2,
+    "adjustment": {
+      "小杨": 0,
+      "小朱": -1,
+      "鸭鸭": -1,
+      "五五": 0,
+      "六六": 0
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 114,
+      "小朱": -41,
+      "鸭鸭": 35,
+      "五五": -561,
+      "六六": 291
+    }
+  },
+  {
+    "roomId": "exp_room_71",
+    "date": "2026-06-24",
+    "originalScores": {
+      "小杨": -56,
+      "小朱": -261,
+      "小赵": 213,
+      "泡泡": 36,
+      "甜甜": -269,
+      "台版": -47,
+      "超超": 235
+    },
+    "oldTable": -47,
+    "originalPlayerSum": -102,
+    "simulatedTable": 183,
+    "requiredPlayerAdjustment": -81,
+    "adjustment": {
+      "小杨": -13,
+      "小朱": -14,
+      "小赵": -13,
+      "泡泡": -13,
+      "甜甜": -14,
+      "超超": -14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -69,
+      "小朱": -275,
+      "小赵": 200,
+      "泡泡": 23,
+      "甜甜": -283,
+      "超超": 221
+    }
+  },
+  {
+    "roomId": "exp_room_72",
+    "date": "2026-06-25",
+    "originalScores": {
+      "小杨": -219,
+      "小朱": -129,
+      "小赵": 270,
+      "泡泡": -63,
+      "小孙": 11,
+      "台版": 182
+    },
+    "oldTable": 182,
+    "originalPlayerSum": -130,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": -69,
+    "adjustment": {
+      "小杨": -14,
+      "小朱": -13,
+      "小赵": -14,
+      "泡泡": -14,
+      "小孙": -14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -233,
+      "小朱": -142,
+      "小赵": 256,
+      "泡泡": -77,
+      "小孙": -3
+    }
+  },
+  {
+    "roomId": "exp_room_73",
+    "date": "2026-06-27",
+    "originalScores": {
+      "小杨": -633,
+      "小朱": -19,
+      "小赵": 155,
+      "鸭鸭": -187,
+      "五五": 254,
+      "六六": 191,
+      "小孙": -5,
+      "台版": 152
+    },
+    "oldTable": 152,
+    "originalPlayerSum": -244,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": 94,
+    "adjustment": {
+      "小杨": 13,
+      "小朱": 14,
+      "小赵": 13,
+      "鸭鸭": 13,
+      "五五": 14,
+      "六六": 13,
+      "小孙": 14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -620,
+      "小朱": -5,
+      "小赵": 168,
+      "鸭鸭": -174,
+      "五五": 268,
+      "六六": 204,
+      "小孙": 9
+    }
+  },
+  {
+    "roomId": "exp_room_74",
+    "date": "2026-06-29",
+    "originalScores": {
+      "小杨": 90,
+      "小朱": 188,
+      "鸭鸭": 169,
+      "五五": -323,
+      "六六": -89,
+      "堃堃": -132,
+      "台版": 198
+    },
+    "oldTable": 198,
+    "originalPlayerSum": -97,
+    "simulatedTable": 160,
+    "requiredPlayerAdjustment": -63,
+    "adjustment": {
+      "小杨": -10,
+      "小朱": -10,
+      "鸭鸭": -11,
+      "五五": -11,
+      "六六": -10,
+      "堃堃": -11
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 80,
+      "小朱": 178,
+      "鸭鸭": 158,
+      "五五": -334,
+      "六六": -99,
+      "堃堃": -143
+    }
+  },
+  {
+    "roomId": "exp_room_75",
+    "date": "2026-07-03",
+    "originalScores": {
+      "小杨": 210,
+      "小朱": 14,
+      "小赵": -592,
+      "五五": -116,
+      "泡泡": 25,
+      "甜甜": 89,
+      "台版": -95
+    },
+    "oldTable": -95,
+    "originalPlayerSum": -370,
+    "simulatedTable": 168,
+    "requiredPlayerAdjustment": 202,
+    "adjustment": {
+      "小杨": 34,
+      "小朱": 34,
+      "小赵": 34,
+      "五五": 33,
+      "泡泡": 34,
+      "甜甜": 33
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 244,
+      "小朱": 48,
+      "小赵": -558,
+      "五五": -83,
+      "泡泡": 59,
+      "甜甜": 122
+    }
+  },
+  {
+    "roomId": "exp_room_76",
+    "date": "2026-07-11",
+    "originalScores": {
+      "小杨": 212,
+      "小朱": -172,
+      "鸭鸭": 36,
+      "六六": 75,
+      "小孙": -288,
+      "堃堃": 34,
+      "台版": 14
+    },
+    "oldTable": 14,
+    "originalPlayerSum": -103,
+    "simulatedTable": 159,
+    "requiredPlayerAdjustment": -56,
+    "adjustment": {
+      "小杨": -9,
+      "小朱": -9,
+      "鸭鸭": -10,
+      "六六": -9,
+      "小孙": -9,
+      "堃堃": -10
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 203,
+      "小朱": -181,
+      "鸭鸭": 26,
+      "六六": 66,
+      "小孙": -297,
+      "堃堃": 24
+    }
+  },
+  {
+    "roomId": "exp_room_77",
+    "date": "2026-07-13",
+    "originalScores": {
+      "小朱": -121,
+      "甜甜": -241,
+      "台版": -35,
+      "超超": -286,
+      "洋洋": 559
+    },
+    "oldTable": -35,
+    "originalPlayerSum": -89,
+    "simulatedTable": 176,
+    "requiredPlayerAdjustment": -87,
+    "adjustment": {
+      "小朱": -22,
+      "甜甜": -22,
+      "超超": -21,
+      "洋洋": -22
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -143,
+      "甜甜": -263,
+      "超超": -307,
+      "洋洋": 537
+    }
+  },
+  {
+    "roomId": "exp_room_78",
+    "date": "2026-07-15",
+    "originalScores": {
+      "小杨": -151,
+      "小朱": -175,
+      "甜甜": -34,
+      "台版": 89,
+      "超超": 488,
+      "洋洋": -228
+    },
+    "oldTable": 89,
+    "originalPlayerSum": -100,
+    "simulatedTable": 159,
+    "requiredPlayerAdjustment": -59,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -12,
+      "甜甜": -11,
+      "超超": -12,
+      "洋洋": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -163,
+      "小朱": -187,
+      "甜甜": -45,
+      "超超": 476,
+      "洋洋": -240
+    }
+  },
+  {
+    "roomId": "exp_room_79",
+    "date": "2026-07-16",
+    "originalScores": {
+      "小杨": 8,
+      "小朱": 264,
+      "五五": -195,
+      "甜甜": 2,
+      "堃堃": 73,
+      "台版": 150,
+      "超超": -312,
+      "洋洋": 18
+    },
+    "oldTable": 150,
+    "originalPlayerSum": -142,
+    "simulatedTable": 185,
+    "requiredPlayerAdjustment": -43,
+    "adjustment": {
+      "小杨": -6,
+      "小朱": -6,
+      "五五": -6,
+      "甜甜": -6,
+      "堃堃": -7,
+      "超超": -6,
+      "洋洋": -6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 2,
+      "小朱": 258,
+      "五五": -201,
+      "甜甜": -4,
+      "堃堃": 66,
+      "超超": -318,
+      "洋洋": 12
+    }
+  },
+  {
+    "roomId": "exp_room_80",
+    "date": "2026-07-19",
+    "originalScores": {
+      "小杨": -372,
+      "鸭鸭": -384,
+      "五五": 704,
+      "六六": -174,
+      "泡泡": -12,
+      "堃堃": -10,
+      "台版": 415
+    },
+    "oldTable": 415,
+    "originalPlayerSum": -248,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": 83,
+    "adjustment": {
+      "小杨": 14,
+      "鸭鸭": 14,
+      "五五": 13,
+      "六六": 14,
+      "泡泡": 14,
+      "堃堃": 14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -358,
+      "鸭鸭": -370,
+      "五五": 717,
+      "六六": -160,
+      "泡泡": 2,
+      "堃堃": 4
+    }
+  },
+  {
+    "roomId": "exp_room_81",
+    "date": "2026-07-21",
+    "originalScores": {
+      "小杨": -208,
+      "小朱": -242,
+      "五五": -376,
+      "泡泡": 377,
+      "台版": -15,
+      "洋洋": 312
+    },
+    "oldTable": -15,
+    "originalPlayerSum": -137,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": -62,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -12,
+      "五五": -13,
+      "泡泡": -13,
+      "洋洋": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -220,
+      "小朱": -254,
+      "五五": -389,
+      "泡泡": 364,
+      "洋洋": 300
+    }
+  },
+  {
+    "roomId": "exp_room_82",
+    "date": "2026-07-23",
+    "originalScores": {
+      "小杨": -95,
+      "小朱": 116,
+      "五五": 138,
+      "六六": -42,
+      "泡泡": -440,
+      "甜甜": -5,
+      "堃堃": 204,
+      "洋洋": -115
+    },
+    "oldTable": null,
+    "originalPlayerSum": -239,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": 76,
+    "adjustment": {
+      "小杨": 9,
+      "小朱": 10,
+      "五五": 10,
+      "六六": 9,
+      "泡泡": 10,
+      "甜甜": 9,
+      "堃堃": 10,
+      "洋洋": 9
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -86,
+      "小朱": 126,
+      "五五": 148,
+      "六六": -33,
+      "泡泡": -430,
+      "甜甜": 4,
+      "堃堃": 214,
+      "洋洋": -106
+    }
+  },
+  {
+    "roomId": "exp_room_83",
+    "date": "2026-07-24",
+    "originalScores": {
+      "小朱": -130,
+      "甜甜": -277,
+      "堃堃": 250,
+      "台版": -161,
+      "超超": 69
+    },
+    "oldTable": -161,
+    "originalPlayerSum": -88,
+    "simulatedTable": 188,
+    "requiredPlayerAdjustment": -100,
+    "adjustment": {
+      "小朱": -25,
+      "甜甜": -25,
+      "堃堃": -25,
+      "超超": -25
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -155,
+      "甜甜": -302,
+      "堃堃": 225,
+      "超超": 44
+    }
+  },
+  {
+    "roomId": "exp_room_84",
+    "date": "2026-07-25",
+    "originalScores": {
+      "小杨": -88,
+      "小朱": 6,
+      "小孙": -110,
+      "台版": 52,
+      "超超": 115
+    },
+    "oldTable": 52,
+    "originalPlayerSum": -77,
+    "simulatedTable": 158,
+    "requiredPlayerAdjustment": -81,
+    "adjustment": {
+      "小杨": -21,
+      "小朱": -20,
+      "小孙": -20,
+      "超超": -20
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -109,
+      "小朱": -14,
+      "小孙": -130,
+      "超超": 95
+    }
+  },
+  {
+    "roomId": "exp_room_85",
+    "date": "2026-07-26",
+    "originalScores": {
+      "小杨": 4,
+      "小朱": 64,
+      "鸭鸭": -313,
+      "五五": -4,
+      "六六": 347,
+      "泡泡": 136,
+      "堃堃": 13,
+      "台版": 229,
+      "超超": -424
+    },
+    "oldTable": 229,
+    "originalPlayerSum": -177,
+    "simulatedTable": 174,
+    "requiredPlayerAdjustment": 3,
+    "adjustment": {
+      "小杨": 1,
+      "小朱": 0,
+      "鸭鸭": 0,
+      "五五": 1,
+      "六六": 0,
+      "泡泡": 0,
+      "堃堃": 0,
+      "超超": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 5,
+      "小朱": 64,
+      "鸭鸭": -313,
+      "五五": -3,
+      "六六": 347,
+      "泡泡": 136,
+      "堃堃": 13,
+      "超超": -423
+    }
+  },
+  {
+    "roomId": "exp_room_86",
+    "date": "2026-07-28",
+    "originalScores": {
+      "小杨": 214,
+      "小朱": -197,
+      "鸭鸭": 129,
+      "五五": -335,
+      "六六": -296,
+      "泡泡": 266,
+      "台版": 295
+    },
+    "oldTable": 295,
+    "originalPlayerSum": -219,
+    "simulatedTable": 181,
+    "requiredPlayerAdjustment": 38,
+    "adjustment": {
+      "小杨": 7,
+      "小朱": 6,
+      "鸭鸭": 6,
+      "五五": 7,
+      "六六": 6,
+      "泡泡": 6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 221,
+      "小朱": -191,
+      "鸭鸭": 135,
+      "五五": -328,
+      "六六": -290,
+      "泡泡": 272
+    }
+  },
+  {
+    "roomId": "exp_room_87",
+    "date": "2026-07-29",
+    "originalScores": {
+      "小朱": 8,
+      "泡泡": 24,
+      "堃堃": -93,
+      "台版": -115,
+      "超超": 26,
+      "洋洋": -32
+    },
+    "oldTable": -115,
+    "originalPlayerSum": -67,
+    "simulatedTable": 195,
+    "requiredPlayerAdjustment": -128,
+    "adjustment": {
+      "小朱": -26,
+      "泡泡": -25,
+      "堃堃": -25,
+      "超超": -26,
+      "洋洋": -26
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -18,
+      "泡泡": -1,
+      "堃堃": -118,
+      "超超": 0,
+      "洋洋": -58
+    }
+  },
+  {
+    "roomId": "exp_room_88",
+    "date": "2026-07-30",
+    "originalScores": {
+      "小杨": -2,
+      "五五": -257,
+      "甜甜": -39,
+      "台版": 165,
+      "超超": 222,
+      "洋洋": -139
+    },
+    "oldTable": 165,
+    "originalPlayerSum": -215,
+    "simulatedTable": 184,
+    "requiredPlayerAdjustment": 31,
+    "adjustment": {
+      "小杨": 7,
+      "五五": 6,
+      "甜甜": 6,
+      "超超": 6,
+      "洋洋": 6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 5,
+      "五五": -251,
+      "甜甜": -33,
+      "超超": 228,
+      "洋洋": -133
+    }
+  },
+  {
+    "roomId": "exp_room_89",
+    "date": "2026-07-31",
+    "originalScores": {
+      "小杨": -225,
+      "小朱": -260,
+      "泡泡": 242,
+      "台版": -10,
+      "洋洋": 169
+    },
+    "oldTable": -10,
+    "originalPlayerSum": -74,
+    "simulatedTable": 182,
+    "requiredPlayerAdjustment": -108,
+    "adjustment": {
+      "小杨": -27,
+      "小朱": -27,
+      "泡泡": -27,
+      "洋洋": -27
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -252,
+      "小朱": -287,
+      "泡泡": 215,
+      "洋洋": 142
+    }
+  },
+  {
+    "roomId": "exp_room_90",
+    "date": "2026-08-04",
+    "originalScores": {
+      "小杨": -156,
+      "小朱": -373,
+      "鸭鸭": 145,
+      "五五": -193,
+      "甜甜": 549,
+      "台版": 255,
+      "洋洋": -167
+    },
+    "oldTable": 255,
+    "originalPlayerSum": -195,
+    "simulatedTable": 198,
+    "requiredPlayerAdjustment": -3,
+    "adjustment": {
+      "小杨": 0,
+      "小朱": -1,
+      "鸭鸭": -1,
+      "五五": 0,
+      "甜甜": -1,
+      "洋洋": 0
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -156,
+      "小朱": -374,
+      "鸭鸭": 144,
+      "五五": -193,
+      "甜甜": 548,
+      "洋洋": -167
+    }
+  },
+  {
+    "roomId": "exp_room_91",
+    "date": "2026-08-06",
+    "originalScores": {
+      "小杨": -219,
+      "小朱": 419,
+      "五五": 98,
+      "泡泡": 93,
+      "甜甜": -146,
+      "堃堃": -198,
+      "台版": -1672,
+      "洋洋": -222
+    },
+    "oldTable": -1672,
+    "originalPlayerSum": -175,
+    "simulatedTable": 171,
+    "requiredPlayerAdjustment": 4,
+    "adjustment": {
+      "小杨": 1,
+      "小朱": 1,
+      "五五": 0,
+      "泡泡": 0,
+      "甜甜": 1,
+      "堃堃": 0,
+      "洋洋": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -218,
+      "小朱": 420,
+      "五五": 98,
+      "泡泡": 93,
+      "甜甜": -145,
+      "堃堃": -198,
+      "洋洋": -221
+    }
+  },
+  {
+    "roomId": "exp_room_92",
+    "date": "2026-08-11",
+    "originalScores": {
+      "小杨": -277,
+      "小朱": -20,
+      "鸭鸭": -76,
+      "甜甜": 526,
+      "台版": 211,
+      "超超": -345
+    },
+    "oldTable": 211,
+    "originalPlayerSum": -192,
+    "simulatedTable": 172,
+    "requiredPlayerAdjustment": 20,
+    "adjustment": {
+      "小杨": 4,
+      "小朱": 4,
+      "鸭鸭": 4,
+      "甜甜": 4,
+      "超超": 4
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -273,
+      "小朱": -16,
+      "鸭鸭": -72,
+      "甜甜": 530,
+      "超超": -341
+    }
+  },
+  {
+    "roomId": "exp_room_93",
+    "date": "2026-08-12",
+    "originalScores": {
+      "小杨": 89,
+      "小朱": -125,
+      "鸭鸭": -61,
+      "甜甜": 32,
+      "台版": -78,
+      "超超": -25,
+      "洋洋": 10
+    },
+    "oldTable": -78,
+    "originalPlayerSum": -80,
+    "simulatedTable": 198,
+    "requiredPlayerAdjustment": -118,
+    "adjustment": {
+      "小杨": -20,
+      "小朱": -20,
+      "鸭鸭": -19,
+      "甜甜": -19,
+      "超超": -20,
+      "洋洋": -20
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 69,
+      "小朱": -145,
+      "鸭鸭": -80,
+      "甜甜": 13,
+      "超超": -45,
+      "洋洋": -10
+    }
+  },
+  {
+    "roomId": "exp_room_94",
+    "date": "2026-08-13",
+    "originalScores": {
+      "小杨": -139,
+      "小朱": -273,
+      "五五": -37,
+      "六六": 303,
+      "台版": 230
+    },
+    "oldTable": 230,
+    "originalPlayerSum": -146,
+    "simulatedTable": 190,
+    "requiredPlayerAdjustment": -44,
+    "adjustment": {
+      "小杨": -11,
+      "小朱": -11,
+      "五五": -11,
+      "六六": -11
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -150,
+      "小朱": -284,
+      "五五": -48,
+      "六六": 292
+    }
+  },
+  {
+    "roomId": "exp_room_95",
+    "date": "2026-08-17",
+    "originalScores": {
+      "小杨": -55,
+      "小朱": 195,
+      "鸭鸭": -159,
+      "五五": -247,
+      "六六": -14,
+      "泡泡": 30,
+      "甜甜": 24,
+      "堃堃": 110,
+      "台版": 46,
+      "洋洋": -50
+    },
+    "oldTable": 46,
+    "originalPlayerSum": -166,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": 3,
+    "adjustment": {
+      "小杨": 0,
+      "小朱": 0,
+      "鸭鸭": 1,
+      "五五": 0,
+      "六六": 0,
+      "泡泡": 0,
+      "甜甜": 0,
+      "堃堃": 1,
+      "洋洋": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -55,
+      "小朱": 195,
+      "鸭鸭": -158,
+      "五五": -247,
+      "六六": -14,
+      "泡泡": 30,
+      "甜甜": 24,
+      "堃堃": 111,
+      "洋洋": -49
+    }
+  },
+  {
+    "roomId": "exp_room_96",
+    "date": "2026-08-19",
+    "originalScores": {
+      "小杨": -194,
+      "小朱": 534,
+      "五五": -313,
+      "泡泡": -186,
+      "堃堃": -4,
+      "台版": 502
+    },
+    "oldTable": 502,
+    "originalPlayerSum": -163,
+    "simulatedTable": 158,
+    "requiredPlayerAdjustment": 5,
+    "adjustment": {
+      "小杨": 1,
+      "小朱": 1,
+      "五五": 1,
+      "泡泡": 1,
+      "堃堃": 1
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -193,
+      "小朱": 535,
+      "五五": -312,
+      "泡泡": -185,
+      "堃堃": -3
+    }
+  },
+  {
+    "roomId": "exp_room_97",
+    "date": "2026-08-20",
+    "originalScores": {
+      "鸭鸭": -199,
+      "五五": 61,
+      "六六": -168,
+      "堃堃": 199,
+      "台版": 297
+    },
+    "oldTable": 297,
+    "originalPlayerSum": -107,
+    "simulatedTable": 169,
+    "requiredPlayerAdjustment": -62,
+    "adjustment": {
+      "鸭鸭": -16,
+      "五五": -15,
+      "六六": -15,
+      "堃堃": -16
+    },
+    "simulatedPlayerTotals": {
+      "鸭鸭": -215,
+      "五五": 46,
+      "六六": -183,
+      "堃堃": 183
+    }
+  },
+  {
+    "roomId": "exp_room_98",
+    "date": "2026-08-21",
+    "originalScores": {
+      "小杨": 61,
+      "小朱": -96,
+      "五五": 195,
+      "泡泡": 107,
+      "堃堃": -357,
+      "台版": 50
+    },
+    "oldTable": 50,
+    "originalPlayerSum": -90,
+    "simulatedTable": 150,
+    "requiredPlayerAdjustment": -60,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -12,
+      "五五": -12,
+      "泡泡": -12,
+      "堃堃": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 49,
+      "小朱": -108,
+      "五五": 183,
+      "泡泡": 95,
+      "堃堃": -369
+    }
+  },
+  {
+    "roomId": "exp_room_99",
+    "date": "2026-08-22",
+    "originalScores": {
+      "小杨": -61,
+      "小朱": 205,
+      "鸭鸭": -164,
+      "六六": -164,
+      "堃堃": 83,
+      "台版": 266
+    },
+    "oldTable": 266,
+    "originalPlayerSum": -101,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": -62,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -13,
+      "鸭鸭": -13,
+      "六六": -12,
+      "堃堃": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -73,
+      "小朱": 192,
+      "鸭鸭": -177,
+      "六六": -176,
+      "堃堃": 71
+    }
+  },
+  {
+    "roomId": "exp_room_100",
+    "date": "2026-08-23",
+    "originalScores": {
+      "小杨": -408,
+      "鸭鸭": -62,
+      "五五": -548,
+      "六六": 18,
+      "泡泡": 400,
+      "甜甜": 369,
+      "台版": -35
+    },
+    "oldTable": -35,
+    "originalPlayerSum": -231,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": 66,
+    "adjustment": {
+      "小杨": 11,
+      "鸭鸭": 11,
+      "五五": 11,
+      "六六": 11,
+      "泡泡": 11,
+      "甜甜": 11
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -397,
+      "鸭鸭": -51,
+      "五五": -537,
+      "六六": 29,
+      "泡泡": 411,
+      "甜甜": 380
+    }
+  },
+  {
+    "roomId": "exp_room_101",
+    "date": "2026-08-24",
+    "originalScores": {
+      "小杨": -196,
+      "小朱": 274,
+      "泡泡": -114,
+      "甜甜": -462,
+      "台版": 482,
+      "超超": -587
+    },
+    "oldTable": 482,
+    "originalPlayerSum": -1085,
+    "simulatedTable": 162,
+    "requiredPlayerAdjustment": 923,
+    "adjustment": {
+      "小杨": 185,
+      "小朱": 185,
+      "泡泡": 185,
+      "甜甜": 184,
+      "超超": 184
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -11,
+      "小朱": 459,
+      "泡泡": 71,
+      "甜甜": -278,
+      "超超": -403
+    }
+  },
+  {
+    "roomId": "exp_room_102",
+    "date": "2026-08-25",
+    "originalScores": {
+      "小杨": -80,
+      "小朱": 227,
+      "五五": -326,
+      "六六": 54,
+      "泡泡": 68,
+      "甜甜": 48,
+      "堃堃": -82,
+      "台版": -180,
+      "洋洋": -33
+    },
+    "oldTable": -180,
+    "originalPlayerSum": -124,
+    "simulatedTable": 197,
+    "requiredPlayerAdjustment": -73,
+    "adjustment": {
+      "小杨": -9,
+      "小朱": -10,
+      "五五": -9,
+      "六六": -9,
+      "泡泡": -9,
+      "甜甜": -9,
+      "堃堃": -9,
+      "洋洋": -9
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -89,
+      "小朱": 217,
+      "五五": -335,
+      "六六": 45,
+      "泡泡": 59,
+      "甜甜": 39,
+      "堃堃": -91,
+      "洋洋": -42
+    }
+  },
+  {
+    "roomId": "exp_room_103",
+    "date": "2026-08-27",
+    "originalScores": {
+      "小杨": 243,
+      "小朱": -434,
+      "泡泡": 166,
+      "甜甜": -354,
+      "堃堃": 231
+    },
+    "oldTable": null,
+    "originalPlayerSum": -148,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": -17,
+    "adjustment": {
+      "小杨": -4,
+      "小朱": -3,
+      "泡泡": -4,
+      "甜甜": -3,
+      "堃堃": -3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 239,
+      "小朱": -437,
+      "泡泡": 162,
+      "甜甜": -357,
+      "堃堃": 228
+    }
+  },
+  {
+    "roomId": "exp_room_104",
+    "date": "2026-08-29",
+    "originalScores": {
+      "小杨": -317,
+      "小朱": 23,
+      "鸭鸭": -170,
+      "五五": -204,
+      "六六": 564,
+      "泡泡": -12,
+      "堃堃": -69
+    },
+    "oldTable": null,
+    "originalPlayerSum": -185,
+    "simulatedTable": 162,
+    "requiredPlayerAdjustment": 23,
+    "adjustment": {
+      "小杨": 4,
+      "小朱": 3,
+      "鸭鸭": 3,
+      "五五": 3,
+      "六六": 4,
+      "泡泡": 3,
+      "堃堃": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -313,
+      "小朱": 26,
+      "鸭鸭": -167,
+      "五五": -201,
+      "六六": 568,
+      "泡泡": -9,
+      "堃堃": -66
+    }
+  },
+  {
+    "roomId": "exp_room_105",
+    "date": "2026-08-30",
+    "originalScores": {
+      "小朱": -64,
+      "鸭鸭": -147,
+      "五五": 152,
+      "六六": -5
+    },
+    "oldTable": null,
+    "originalPlayerSum": -64,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": -99,
+    "adjustment": {
+      "小朱": -24,
+      "鸭鸭": -25,
+      "五五": -25,
+      "六六": -25
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -88,
+      "鸭鸭": -172,
+      "五五": 127,
+      "六六": -30
+    }
+  },
+  {
+    "roomId": "exp_room_106",
+    "date": "2026-09-02",
+    "originalScores": {
+      "小杨": 121,
+      "小朱": -256,
+      "鸭鸭": -28,
+      "五五": 341
+    },
+    "oldTable": null,
+    "originalPlayerSum": 178,
+    "simulatedTable": 158,
+    "requiredPlayerAdjustment": -336,
+    "adjustment": {
+      "小杨": -84,
+      "小朱": -84,
+      "鸭鸭": -84,
+      "五五": -84
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 37,
+      "小朱": -340,
+      "鸭鸭": -112,
+      "五五": 257
+    }
+  },
+  {
+    "roomId": "exp_room_107",
+    "date": "2026-09-05",
+    "originalScores": {
+      "小杨": -205,
+      "小朱": 438,
+      "五五": -101,
+      "六六": -228
+    },
+    "oldTable": null,
+    "originalPlayerSum": -96,
+    "simulatedTable": 166,
+    "requiredPlayerAdjustment": -70,
+    "adjustment": {
+      "小杨": -17,
+      "小朱": -18,
+      "五五": -18,
+      "六六": -17
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -222,
+      "小朱": 420,
+      "五五": -119,
+      "六六": -245
+    }
+  },
+  {
+    "roomId": "exp_room_108",
+    "date": "2026-09-07",
+    "originalScores": {
+      "小杨": 169,
+      "小朱": -262,
+      "五五": 163,
+      "六六": -247,
+      "泡泡": -32,
+      "甜甜": 13
+    },
+    "oldTable": null,
+    "originalPlayerSum": -196,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": 33,
+    "adjustment": {
+      "小杨": 6,
+      "小朱": 6,
+      "五五": 5,
+      "六六": 5,
+      "泡泡": 5,
+      "甜甜": 6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 175,
+      "小朱": -256,
+      "五五": 168,
+      "六六": -242,
+      "泡泡": -27,
+      "甜甜": 19
+    }
+  },
+  {
+    "roomId": "exp_room_109",
+    "date": "2026-09-08",
+    "originalScores": {
+      "小杨": -141,
+      "小朱": -833,
+      "五五": 226,
+      "泡泡": 430,
+      "甜甜": -275,
+      "洋洋": 439
+    },
+    "oldTable": null,
+    "originalPlayerSum": -154,
+    "simulatedTable": 181,
+    "requiredPlayerAdjustment": -27,
+    "adjustment": {
+      "小杨": -4,
+      "小朱": -5,
+      "五五": -4,
+      "泡泡": -4,
+      "甜甜": -5,
+      "洋洋": -5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -145,
+      "小朱": -838,
+      "五五": 222,
+      "泡泡": 426,
+      "甜甜": -280,
+      "洋洋": 434
+    }
+  },
+  {
+    "roomId": "exp_room_110",
+    "date": "2026-09-09",
+    "originalScores": {
+      "小朱": -177,
+      "五五": 143,
+      "泡泡": -125,
+      "甜甜": -285,
+      "洋洋": 304
+    },
+    "oldTable": null,
+    "originalPlayerSum": -140,
+    "simulatedTable": 197,
+    "requiredPlayerAdjustment": -57,
+    "adjustment": {
+      "小朱": -12,
+      "五五": -11,
+      "泡泡": -12,
+      "甜甜": -11,
+      "洋洋": -11
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -189,
+      "五五": 132,
+      "泡泡": -137,
+      "甜甜": -296,
+      "洋洋": 293
+    }
+  },
+  {
+    "roomId": "exp_room_111",
+    "date": "2026-09-13",
+    "originalScores": {
+      "小杨": 116,
+      "鸭鸭": -75,
+      "五五": -590,
+      "六六": -28,
+      "泡泡": 417
+    },
+    "oldTable": null,
+    "originalPlayerSum": -160,
+    "simulatedTable": 188,
+    "requiredPlayerAdjustment": -28,
+    "adjustment": {
+      "小杨": -5,
+      "鸭鸭": -6,
+      "五五": -6,
+      "六六": -5,
+      "泡泡": -6
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 111,
+      "鸭鸭": -81,
+      "五五": -596,
+      "六六": -33,
+      "泡泡": 411
+    }
+  },
+  {
+    "roomId": "exp_room_112",
+    "date": "2026-09-14",
+    "originalScores": {
+      "小杨": -52,
+      "小朱": 7,
+      "鸭鸭": 53,
+      "五五": -6,
+      "泡泡": -79
+    },
+    "oldTable": null,
+    "originalPlayerSum": -77,
+    "simulatedTable": 183,
+    "requiredPlayerAdjustment": -106,
+    "adjustment": {
+      "小杨": -22,
+      "小朱": -21,
+      "鸭鸭": -21,
+      "五五": -21,
+      "泡泡": -21
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -74,
+      "小朱": -14,
+      "鸭鸭": 32,
+      "五五": -27,
+      "泡泡": -100
+    }
+  },
+  {
+    "roomId": "exp_room_113",
+    "date": "2026-09-16",
+    "originalScores": {
+      "小朱": -375,
+      "五五": -16,
+      "泡泡": 607,
+      "超超": -94,
+      "洋洋": -263
+    },
+    "oldTable": null,
+    "originalPlayerSum": -141,
+    "simulatedTable": 181,
+    "requiredPlayerAdjustment": -40,
+    "adjustment": {
+      "小朱": -8,
+      "五五": -8,
+      "泡泡": -8,
+      "超超": -8,
+      "洋洋": -8
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -383,
+      "五五": -24,
+      "泡泡": 599,
+      "超超": -102,
+      "洋洋": -271
+    }
+  },
+  {
+    "roomId": "exp_room_114",
+    "date": "2026-09-17",
+    "originalScores": {
+      "小杨": -64,
+      "小朱": -86,
+      "五五": 121,
+      "泡泡": -130,
+      "超超": 106,
+      "洋洋": -63
+    },
+    "oldTable": null,
+    "originalPlayerSum": -116,
+    "simulatedTable": 177,
+    "requiredPlayerAdjustment": -61,
+    "adjustment": {
+      "小杨": -10,
+      "小朱": -10,
+      "五五": -10,
+      "泡泡": -10,
+      "超超": -11,
+      "洋洋": -10
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -74,
+      "小朱": -96,
+      "五五": 111,
+      "泡泡": -140,
+      "超超": 95,
+      "洋洋": -73
+    }
+  },
+  {
+    "roomId": "exp_room_115",
+    "date": "2026-09-18",
+    "originalScores": {
+      "小杨": -249,
+      "小朱": 71,
+      "五五": 310,
+      "甜甜": -96,
+      "洋洋": -151
+    },
+    "oldTable": null,
+    "originalPlayerSum": -115,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": -84,
+    "adjustment": {
+      "小杨": -17,
+      "小朱": -16,
+      "五五": -17,
+      "甜甜": -17,
+      "洋洋": -17
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -266,
+      "小朱": 55,
+      "五五": 293,
+      "甜甜": -113,
+      "洋洋": -168
+    }
+  },
+  {
+    "roomId": "exp_room_116",
+    "date": "2026-09-19",
+    "originalScores": {
+      "小杨": -62,
+      "小朱": 4,
+      "鸭鸭": -143,
+      "五五": 11,
+      "甜甜": 8,
+      "超超": 101
+    },
+    "oldTable": null,
+    "originalPlayerSum": -81,
+    "simulatedTable": 184,
+    "requiredPlayerAdjustment": -103,
+    "adjustment": {
+      "小杨": -17,
+      "小朱": -18,
+      "鸭鸭": -17,
+      "五五": -17,
+      "甜甜": -17,
+      "超超": -17
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -79,
+      "小朱": -14,
+      "鸭鸭": -160,
+      "五五": -6,
+      "甜甜": -9,
+      "超超": 84
+    }
+  },
+  {
+    "roomId": "exp_room_117",
+    "date": "2026-09-22",
+    "originalScores": {
+      "小杨": 33,
+      "小朱": 163,
+      "鸭鸭": -71,
+      "五五": 32,
+      "甜甜": -88,
+      "堃堃": -117,
+      "超超": -75
+    },
+    "oldTable": null,
+    "originalPlayerSum": -123,
+    "simulatedTable": 186,
+    "requiredPlayerAdjustment": -63,
+    "adjustment": {
+      "小杨": -9,
+      "小朱": -9,
+      "鸭鸭": -9,
+      "五五": -9,
+      "甜甜": -9,
+      "堃堃": -9,
+      "超超": -9
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 24,
+      "小朱": 154,
+      "鸭鸭": -80,
+      "五五": 23,
+      "甜甜": -97,
+      "堃堃": -126,
+      "超超": -84
+    }
+  },
+  {
+    "roomId": "exp_room_118",
+    "date": "2026-09-24",
+    "originalScores": {
+      "小杨": -206,
+      "小朱": 101,
+      "五五": -83,
+      "泡泡": 87,
+      "甜甜": -7,
+      "洋洋": 41
+    },
+    "oldTable": null,
+    "originalPlayerSum": -67,
+    "simulatedTable": 155,
+    "requiredPlayerAdjustment": -88,
+    "adjustment": {
+      "小杨": -14,
+      "小朱": -15,
+      "五五": -14,
+      "泡泡": -15,
+      "甜甜": -15,
+      "洋洋": -15
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -220,
+      "小朱": 86,
+      "五五": -97,
+      "泡泡": 72,
+      "甜甜": -22,
+      "洋洋": 26
+    }
+  },
+  {
+    "roomId": "exp_room_119",
+    "date": "2026-09-30",
+    "originalScores": {
+      "小杨": 173,
+      "小朱": -14,
+      "鸭鸭": -58,
+      "五五": -42,
+      "泡泡": -32,
+      "甜甜": -48,
+      "洋洋": -90
+    },
+    "oldTable": null,
+    "originalPlayerSum": -111,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": -54,
+    "adjustment": {
+      "小杨": -8,
+      "小朱": -8,
+      "鸭鸭": -7,
+      "五五": -7,
+      "泡泡": -8,
+      "甜甜": -8,
+      "洋洋": -8
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 165,
+      "小朱": -22,
+      "鸭鸭": -65,
+      "五五": -49,
+      "泡泡": -40,
+      "甜甜": -56,
+      "洋洋": -98
+    }
+  },
+  {
+    "roomId": "exp_room_120",
+    "date": "2026-10-02",
+    "originalScores": {
+      "小杨": -631,
+      "小朱": -511,
+      "鸭鸭": -272,
+      "五五": 1405,
+      "泡泡": -130
+    },
+    "oldTable": null,
+    "originalPlayerSum": -139,
+    "simulatedTable": 163,
+    "requiredPlayerAdjustment": -24,
+    "adjustment": {
+      "小杨": -5,
+      "小朱": -4,
+      "鸭鸭": -5,
+      "五五": -5,
+      "泡泡": -5
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -636,
+      "小朱": -515,
+      "鸭鸭": -277,
+      "五五": 1400,
+      "泡泡": -135
+    }
+  },
+  {
+    "roomId": "exp_room_121",
+    "date": "2026-10-07",
+    "originalScores": {
+      "小杨": 78,
+      "小朱": -52,
+      "鸭鸭": 2,
+      "五五": 96,
+      "六六": 358
+    },
+    "oldTable": null,
+    "originalPlayerSum": 482,
+    "simulatedTable": 151,
+    "requiredPlayerAdjustment": -633,
+    "adjustment": {
+      "小杨": -126,
+      "小朱": -127,
+      "鸭鸭": -126,
+      "五五": -127,
+      "六六": -127
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -48,
+      "小朱": -179,
+      "鸭鸭": -124,
+      "五五": -31,
+      "六六": 231
+    }
+  },
+  {
+    "roomId": "exp_room_122",
+    "date": "2026-10-09",
+    "originalScores": {
+      "小朱": -34,
+      "泡泡": -123,
+      "甜甜": 306,
+      "超超": -234,
+      "洋洋": 39
+    },
+    "oldTable": null,
+    "originalPlayerSum": -46,
+    "simulatedTable": 170,
+    "requiredPlayerAdjustment": -124,
+    "adjustment": {
+      "小朱": -25,
+      "泡泡": -25,
+      "甜甜": -24,
+      "超超": -25,
+      "洋洋": -25
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -59,
+      "泡泡": -148,
+      "甜甜": 282,
+      "超超": -259,
+      "洋洋": 14
+    }
+  },
+  {
+    "roomId": "exp_room_123",
+    "date": "2026-10-10",
+    "originalScores": {
+      "小杨": -327,
+      "小朱": 156,
+      "泡泡": -84,
+      "甜甜": 123,
+      "超超": -36,
+      "洋洋": 77
+    },
+    "oldTable": null,
+    "originalPlayerSum": -91,
+    "simulatedTable": 151,
+    "requiredPlayerAdjustment": -60,
+    "adjustment": {
+      "小杨": -10,
+      "小朱": -10,
+      "泡泡": -10,
+      "甜甜": -10,
+      "超超": -10,
+      "洋洋": -10
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -337,
+      "小朱": 146,
+      "泡泡": -94,
+      "甜甜": 113,
+      "超超": -46,
+      "洋洋": 67
+    }
+  },
+  {
+    "roomId": "exp_room_124",
+    "date": "2026-10-11",
+    "originalScores": {
+      "小杨": 2,
+      "小朱": -155,
+      "鸭鸭": -351,
+      "五五": 71,
+      "六六": 56
+    },
+    "oldTable": null,
+    "originalPlayerSum": -377,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": 212,
+    "adjustment": {
+      "小杨": 42,
+      "小朱": 43,
+      "鸭鸭": 43,
+      "五五": 42,
+      "六六": 42
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 44,
+      "小朱": -112,
+      "鸭鸭": -308,
+      "五五": 113,
+      "六六": 98
+    }
+  },
+  {
+    "roomId": "exp_room_125",
+    "date": "2026-10-12",
+    "originalScores": {
+      "甜甜": -377,
+      "超超": -98,
+      "洋洋": 318
+    },
+    "oldTable": null,
+    "originalPlayerSum": -157,
+    "simulatedTable": 200,
+    "requiredPlayerAdjustment": -43,
+    "adjustment": {
+      "甜甜": -14,
+      "超超": -14,
+      "洋洋": -15
+    },
+    "simulatedPlayerTotals": {
+      "甜甜": -391,
+      "超超": -112,
+      "洋洋": 303
+    }
+  },
+  {
+    "roomId": "exp_room_126",
+    "date": "2026-10-13",
+    "originalScores": {
+      "小朱": -52,
+      "五五": -279,
+      "泡泡": 259,
+      "甜甜": 143,
+      "堃堃": -138,
+      "超超": -89
+    },
+    "oldTable": null,
+    "originalPlayerSum": -156,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": -43,
+    "adjustment": {
+      "小朱": -7,
+      "五五": -8,
+      "泡泡": -7,
+      "甜甜": -7,
+      "堃堃": -7,
+      "超超": -7
+    },
+    "simulatedPlayerTotals": {
+      "小朱": -59,
+      "五五": -287,
+      "泡泡": 252,
+      "甜甜": 136,
+      "堃堃": -145,
+      "超超": -96
+    }
+  },
+  {
+    "roomId": "exp_room_127",
+    "date": "2026-10-14",
+    "originalScores": {
+      "泡泡": -122,
+      "甜甜": -89,
+      "超超": -166,
+      "洋洋": 171
+    },
+    "oldTable": null,
+    "originalPlayerSum": -206,
+    "simulatedTable": 158,
+    "requiredPlayerAdjustment": 48,
+    "adjustment": {
+      "泡泡": 12,
+      "甜甜": 12,
+      "超超": 12,
+      "洋洋": 12
+    },
+    "simulatedPlayerTotals": {
+      "泡泡": -110,
+      "甜甜": -77,
+      "超超": -154,
+      "洋洋": 183
+    }
+  },
+  {
+    "roomId": "exp_room_128",
+    "date": "2026-10-27",
+    "originalScores": {
+      "小杨": -55,
+      "鸭鸭": -31,
+      "泡泡": 272,
+      "甜甜": -34,
+      "超超": -694,
+      "洋洋": 347
+    },
+    "oldTable": null,
+    "originalPlayerSum": -195,
+    "simulatedTable": 177,
+    "requiredPlayerAdjustment": 18,
+    "adjustment": {
+      "小杨": 3,
+      "鸭鸭": 3,
+      "泡泡": 3,
+      "甜甜": 3,
+      "超超": 3,
+      "洋洋": 3
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -52,
+      "鸭鸭": -28,
+      "泡泡": 275,
+      "甜甜": -31,
+      "超超": -691,
+      "洋洋": 350
+    }
+  },
+  {
+    "roomId": "exp_room_129",
+    "date": "2026-10-31",
+    "originalScores": {
+      "小杨": -308,
+      "小朱": 189,
+      "鸭鸭": -252,
+      "五五": -57,
+      "六六": 279
+    },
+    "oldTable": null,
+    "originalPlayerSum": -149,
+    "simulatedTable": 192,
+    "requiredPlayerAdjustment": -43,
+    "adjustment": {
+      "小杨": -9,
+      "小朱": -9,
+      "鸭鸭": -8,
+      "五五": -9,
+      "六六": -8
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -317,
+      "小朱": 180,
+      "鸭鸭": -260,
+      "五五": -66,
+      "六六": 271
+    }
+  },
+  {
+    "roomId": "exp_room_130",
+    "date": "2026-11-01",
+    "originalScores": {
+      "小杨": -192,
+      "六六": -182,
+      "泡泡": 174,
+      "甜甜": 110
+    },
+    "oldTable": null,
+    "originalPlayerSum": -90,
+    "simulatedTable": 179,
+    "requiredPlayerAdjustment": -89,
+    "adjustment": {
+      "小杨": -22,
+      "六六": -23,
+      "泡泡": -22,
+      "甜甜": -22
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -214,
+      "六六": -205,
+      "泡泡": 152,
+      "甜甜": 88
+    }
+  },
+  {
+    "roomId": "exp_room_131",
+    "date": "2026-11-04",
+    "originalScores": {
+      "小杨": 399,
+      "小朱": 23,
+      "泡泡": -467,
+      "甜甜": -72
+    },
+    "oldTable": null,
+    "originalPlayerSum": -117,
+    "simulatedTable": 171,
+    "requiredPlayerAdjustment": -54,
+    "adjustment": {
+      "小杨": -14,
+      "小朱": -13,
+      "泡泡": -13,
+      "甜甜": -14
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 385,
+      "小朱": 10,
+      "泡泡": -480,
+      "甜甜": -86
+    }
+  },
+  {
+    "roomId": "exp_room_132",
+    "date": "2026-11-05",
+    "originalScores": {
+      "五五": -11,
+      "泡泡": 183,
+      "甜甜": -105,
+      "超超": -189
+    },
+    "oldTable": null,
+    "originalPlayerSum": -122,
+    "simulatedTable": 165,
+    "requiredPlayerAdjustment": -43,
+    "adjustment": {
+      "五五": -10,
+      "泡泡": -11,
+      "甜甜": -11,
+      "超超": -11
+    },
+    "simulatedPlayerTotals": {
+      "五五": -21,
+      "泡泡": 172,
+      "甜甜": -116,
+      "超超": -200
+    }
+  },
+  {
+    "roomId": "exp_room_133",
+    "date": "2026-11-09",
+    "originalScores": {
+      "小杨": 100,
+      "小朱": 12,
+      "泡泡": -158,
+      "甜甜": -42
+    },
+    "oldTable": null,
+    "originalPlayerSum": -88,
+    "simulatedTable": 156,
+    "requiredPlayerAdjustment": -68,
+    "adjustment": {
+      "小杨": -17,
+      "小朱": -17,
+      "泡泡": -17,
+      "甜甜": -17
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 83,
+      "小朱": -5,
+      "泡泡": -175,
+      "甜甜": -59
+    }
+  },
+  {
+    "roomId": "exp_room_134",
+    "date": "2026-11-11",
+    "originalScores": {
+      "小杨": -33,
+      "小朱": -165,
+      "五五": -108,
+      "六六": 198,
+      "甜甜": 225,
+      "超超": 302,
+      "洋洋": -492
+    },
+    "oldTable": null,
+    "originalPlayerSum": -73,
+    "simulatedTable": 152,
+    "requiredPlayerAdjustment": -79,
+    "adjustment": {
+      "小杨": -12,
+      "小朱": -11,
+      "五五": -11,
+      "六六": -11,
+      "甜甜": -12,
+      "超超": -11,
+      "洋洋": -11
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -45,
+      "小朱": -176,
+      "五五": -119,
+      "六六": 187,
+      "甜甜": 213,
+      "超超": 291,
+      "洋洋": -503
+    }
+  },
+  {
+    "roomId": "exp_room_135",
+    "date": "2026-11-12",
+    "originalScores": {
+      "小杨": 1,
+      "小朱": 159,
+      "五五": -160,
+      "泡泡": -7,
+      "甜甜": -83
+    },
+    "oldTable": null,
+    "originalPlayerSum": -90,
+    "simulatedTable": 196,
+    "requiredPlayerAdjustment": -106,
+    "adjustment": {
+      "小杨": -21,
+      "小朱": -21,
+      "五五": -22,
+      "泡泡": -21,
+      "甜甜": -21
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -20,
+      "小朱": 138,
+      "五五": -182,
+      "泡泡": -28,
+      "甜甜": -104
+    }
+  },
+  {
+    "roomId": "exp_room_136",
+    "date": "2026-11-13",
+    "originalScores": {
+      "小杨": -213,
+      "小朱": 364,
+      "鸭鸭": 222,
+      "五五": -217,
+      "甜甜": -259
+    },
+    "oldTable": null,
+    "originalPlayerSum": -103,
+    "simulatedTable": 176,
+    "requiredPlayerAdjustment": -73,
+    "adjustment": {
+      "小杨": -15,
+      "小朱": -14,
+      "鸭鸭": -15,
+      "五五": -14,
+      "甜甜": -15
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -228,
+      "小朱": 350,
+      "鸭鸭": 207,
+      "五五": -231,
+      "甜甜": -274
+    }
+  },
+  {
+    "roomId": "exp_room_137",
+    "date": "2026-11-16",
+    "originalScores": {
+      "小杨": 333,
+      "小朱": 46,
+      "泡泡": -143,
+      "甜甜": -339
+    },
+    "oldTable": null,
+    "originalPlayerSum": -103,
+    "simulatedTable": 158,
+    "requiredPlayerAdjustment": -55,
+    "adjustment": {
+      "小杨": -14,
+      "小朱": -14,
+      "泡泡": -14,
+      "甜甜": -13
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 319,
+      "小朱": 32,
+      "泡泡": -157,
+      "甜甜": -352
+    }
+  },
+  {
+    "roomId": "exp_room_138",
+    "date": "2026-11-18",
+    "originalScores": {
+      "小杨": 135,
+      "小朱": 134,
+      "鸭鸭": 183,
+      "六六": -223,
+      "堃堃": -369
+    },
+    "oldTable": null,
+    "originalPlayerSum": -140,
+    "simulatedTable": 199,
+    "requiredPlayerAdjustment": -59,
+    "adjustment": {
+      "小杨": -11,
+      "小朱": -12,
+      "鸭鸭": -12,
+      "六六": -12,
+      "堃堃": -12
+    },
+    "simulatedPlayerTotals": {
+      "小杨": 124,
+      "小朱": 122,
+      "鸭鸭": 171,
+      "六六": -235,
+      "堃堃": -381
+    }
+  },
+  {
+    "roomId": "exp_room_139",
+    "date": "2026-11-19",
+    "originalScores": {
+      "小杨": -99,
+      "小朱": 387,
+      "五五": -328,
+      "六六": -59
+    },
+    "oldTable": null,
+    "originalPlayerSum": -99,
+    "simulatedTable": 153,
+    "requiredPlayerAdjustment": -54,
+    "adjustment": {
+      "小杨": -13,
+      "小朱": -14,
+      "五五": -14,
+      "六六": -13
+    },
+    "simulatedPlayerTotals": {
+      "小杨": -112,
+      "小朱": 373,
+      "五五": -342,
+      "六六": -72
+    }
+  }
+]

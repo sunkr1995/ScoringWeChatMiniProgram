@@ -1,0 +1,48 @@
+<svg width="620" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 620 500">
+<rect width="620" height="500" x="0" y="0" fill="#fff"></rect>
+<path d="M310 247.5L277.5 266.3L277.5 303.8L310 322.5L342.5 303.8L342.5 266.3L310 247.5L310 285ZM310 172.5L212.6 228.7L212.6 341.2L310 397.5L407.4 341.3L407.4 228.8L310 172.5L310 210L375 247.5L375 322.5L310 360L245 322.5L245 247.5L310 210Z" fill="#fff" class="zr50-cls-175"></path>
+<path d="M310 210L245 247.5L245 322.5L310 360L375 322.5L375 247.5L310 210L310 247.5L342.5 266.3L342.5 303.8L310 322.5L277.5 303.8L277.5 266.3L310 247.5ZM310 135L180.1 210L180.1 360L310 435L439.9 360L439.9 210L310 135L310 172.5L407.4 228.8L407.4 341.3L310 397.5L212.6 341.2L212.6 228.7L310 172.5Z" fill="#f3f7fb" class="zr50-cls-175"></path>
+<path d="M310 285M310 247.5L277.5 266.3L277.5 303.8L310 322.5L342.5 303.8L342.5 266.3L310 247.5M310 210L245 247.5L245 322.5L310 360L375 322.5L375 247.5L310 210M310 172.5L212.6 228.7L212.6 341.2L310 397.5L407.4 341.3L407.4 228.8L310 172.5M310 135L180.1 210L180.1 360L310 435L439.9 360L439.9 210L310 135" fill="none" pointer-events="visible" stroke="#E0E6F1" class="zr50-cls-175"></path>
+<path d="M310.5 285L310.5 135" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" y="-6.5" transform="translate(310 120)" fill="#44556a">收益能力</text>
+<path d="M310 285L180.1 210" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(167.1058 202.5)" fill="#44556a">胜率稳定性</text>
+<path d="M310 285L180.1 360" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(167.1058 367.5)" fill="#44556a">爆发力/赔率</text>
+<path d="M310.5 285L310.5 435" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" y="6.5" transform="translate(310 450)" fill="#44556a">控分稳健度</text>
+<path d="M310 285L439.9 360" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(452.8942 367.5)" fill="#44556a">后程续航力</text>
+<path d="M310 285L439.9 210" fill="none" pointer-events="visible" stroke="#bbb" stroke-linecap="round" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:13px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(452.8942 202.5)" fill="#44556a">逆风韧性</text>
+<polyline points="310 177.3 251.8 251.4 180.1 360 310 435 372.2 320.9 356.6 258.1 310 177.3" fill="none" pointer-events="visible" stroke="#168a65" stroke-width="3" stroke-linejoin="round" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-176"></polyline>
+<polygon points="310 177.3 251.8 251.4 180.1 360 310 435 372.2 320.9 356.6 258.1 310 177.3" fill="rgb(22,138,101)" fill-opacity="0.154" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-177"></polygon>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,310,177.2884)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,251.8429,251.423)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,180.0962,360)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,310,435)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,372.2051,320.9142)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(4,0,0,4,356.555,258.1215)" fill="#168a65" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-178"></path>
+<path d="M-110.8 -5l221.6 0l0 50l-221.6 0Z" transform="translate(310 25)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr50-cls-175"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:18px;font-family:Microsoft YaHei, PingFang SC, sans-serif;font-weight:bold;" xml:space="preserve" y="9" transform="translate(310 25)" fill="#464646">泡泡 · 六维雷达</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" xml:space="preserve" y="34" transform="translate(310 25)" fill="#6E7079">模拟实验 / 队员Min-Max标准化 / ≥12圈</text>
+<style ><![CDATA[
+.zr50-cls-175:hover {
+pointer-events:none;
+}
+.zr50-cls-176:hover {
+cursor:pointer;
+}
+.zr50-cls-177:hover {
+cursor:pointer;
+fill:rgba(24,151,111,0.22);
+}
+.zr50-cls-178:hover {
+cursor:pointer;
+fill:rgba(24,151,111,1);
+}
+
+]]>
+
+</style>
+</svg>

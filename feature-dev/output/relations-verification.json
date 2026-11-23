@@ -1,0 +1,7 @@
+{
+  "method": "单圈极值归因",
+  "boundaryTests": "passed",
+  "independentPairs": 140,
+  "simulationHash": "366f4e1258c8cd2051176577a553bc1faee8ff4c19bd60e6ed5dd298c8a92592",
+  "unchangedSimulation": true
+}

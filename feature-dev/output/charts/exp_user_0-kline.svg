@@ -1,0 +1,237 @@
+<svg width="1250" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1250 500">
+<rect width="1250" height="500" x="0" y="0" fill="#fff"></rect>
+<path d="M80 410.5L1215 410.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<path d="M80 350.5L1215 350.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<path d="M80 290.5L1215 290.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<path d="M80 230.5L1215 230.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<path d="M80 170.5L1215 170.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<path d="M80 110.5L1215 110.5" fill="none" pointer-events="visible" stroke="#e8edf3" class="zr41-cls-144"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" y="-6" transform="translate(80 95)" fill="#6E7079">累计原始分</text>
+<path d="M80 170.5L1215 170.5" fill="none" pointer-events="visible" stroke="#6E7079" stroke-linecap="round" class="zr41-cls-144"></path>
+<path d="M80.5 170L80.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M109.5 170L109.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M137.5 170L137.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M166.5 170L166.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M195.5 170L195.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M224.5 170L224.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M253.5 170L253.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M282.5 170L282.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M311.5 170L311.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M339.5 170L339.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M368.5 170L368.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M397.5 170L397.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M426.5 170L426.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M455.5 170L455.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M484.5 170L484.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M513.5 170L513.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M541.5 170L541.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M570.5 170L570.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M599.5 170L599.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M628.5 170L628.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M657.5 170L657.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M686.5 170L686.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M715.5 170L715.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M743.5 170L743.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M772.5 170L772.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M801.5 170L801.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M830.5 170L830.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M859.5 170L859.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M888.5 170L888.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M917.5 170L917.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M945.5 170L945.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M974.5 170L974.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1003.5 170L1003.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1032.5 170L1032.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1061.5 170L1061.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1090.5 170L1090.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1119.5 170L1119.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1147.5 170L1147.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1176.5 170L1176.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1205.5 170L1205.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<path d="M1215.5 170L1215.5 175" fill="none" pointer-events="visible" stroke="#6E7079" class="zr41-cls-144"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 410)" fill="#6E7079">-8,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 350)" fill="#6E7079">-6,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 290)" fill="#6E7079">-4,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 230)" fill="#6E7079">-2,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 170)" fill="#6E7079">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="translate(72 110)" fill="#6E7079">2,000</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,84.8093,418)" fill="#6E7079">2026-01-03</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,113.6653,418)" fill="#6E7079">2026-01-15</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,142.5212,418)" fill="#6E7079">2026-01-23</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,171.3771,418)" fill="#6E7079">2026-02-08</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,200.2331,418)" fill="#6E7079">2026-02-13</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,229.089,418)" fill="#6E7079">2026-02-27</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,257.9449,418)" fill="#6E7079">2026-03-06</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,286.8008,418)" fill="#6E7079">2026-03-13</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,315.6568,418)" fill="#6E7079">2026-03-19</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,344.5127,418)" fill="#6E7079">2026-03-26</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,373.3686,418)" fill="#6E7079">2026-03-31</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,402.2246,418)" fill="#6E7079">2026-04-07</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,431.0805,418)" fill="#6E7079">2026-04-13</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,459.9364,418)" fill="#6E7079">2026-04-19</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,488.7924,418)" fill="#6E7079">2026-04-25</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,517.6483,418)" fill="#6E7079">2026-05-16</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,546.5042,418)" fill="#6E7079">2026-05-20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,575.3602,418)" fill="#6E7079">2026-05-28</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,604.2161,418)" fill="#6E7079">2026-06-03</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,633.072,418)" fill="#6E7079">2026-06-11</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,661.928,418)" fill="#6E7079">2026-06-23</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,690.7839,418)" fill="#6E7079">2026-06-27</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,719.6398,418)" fill="#6E7079">2026-07-11</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,748.4958,418)" fill="#6E7079">2026-07-19</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,777.3517,418)" fill="#6E7079">2026-07-25</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,806.2076,418)" fill="#6E7079">2026-07-30</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,835.0636,418)" fill="#6E7079">2026-08-06</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,863.9195,418)" fill="#6E7079">2026-08-13</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,892.7754,418)" fill="#6E7079">2026-08-21</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,921.6314,418)" fill="#6E7079">2026-08-24</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,950.4873,418)" fill="#6E7079">2026-08-29</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,979.3432,418)" fill="#6E7079">2026-09-07</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1008.1992,418)" fill="#6E7079">2026-09-14</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1037.0551,418)" fill="#6E7079">2026-09-19</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1065.911,418)" fill="#6E7079">2026-09-30</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1094.7669,418)" fill="#6E7079">2026-10-10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1123.6229,418)" fill="#6E7079">2026-10-31</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1152.4788,418)" fill="#6E7079">2026-11-09</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1181.3347,418)" fill="#6E7079">2026-11-13</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:10px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" transform="matrix(0.819,-0.574,0.574,0.819,1210.1907,418)" fill="#6E7079">2026-11-19</text>
+<path d="M82.5 170L86.5 170L86.5 174.3L82.5 174.3ZM84.5 170M84.5 174.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M92.5 174.3L96.5 174.3L96.5 176.5L92.5 176.5ZM94.5 171.5L94.5 174.3M94.5 177.3L94.5 176.5" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M101.5 165.5L106.5 165.5L106.5 176.5L101.5 176.5ZM103.5 165.5M103.5 176.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M111.5 165.5L115.5 165.5L115.5 166.6L111.5 166.6ZM113.5 163.6L113.5 165.5M113.5 170.1L113.5 166.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="3" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M121.5 154.3L125.5 154.3L125.5 166.6L121.5 166.6ZM123.5 154.3M123.5 167.7L123.5 166.6" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="4" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M130.5 154.3L135.5 154.3L135.5 155.7L130.5 155.7ZM132.5 151.3L132.5 154.3M132.5 159.6L132.5 155.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="5" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M140.5 153.5L144.5 153.5L144.5 155.7L140.5 155.7ZM142.5 152.7L142.5 153.5M142.5 158.5L142.5 155.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="6" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M149.5 153.5L154.5 153.5L154.5 157.2L149.5 157.2ZM151.5 152.5L151.5 153.5M151.5 161.2L151.5 157.2" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="7" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M159.5 153.3L163.5 153.3L163.5 157.2L159.5 157.2ZM161.5 153.3M161.5 160.8L161.5 157.2" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="8" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M169.5 152.4L173.5 152.4L173.5 153.3L169.5 153.3ZM171.5 151.3L171.5 152.4M171.5 157L171.5 153.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M178.5 152.4L183.5 152.4L183.5 168.5L178.5 168.5ZM180.5 152.4M180.5 168.5" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="10" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M188.5 168.5L192.5 168.5L192.5 171L188.5 171ZM190.5 167.2L190.5 168.5M190.5 171" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="11" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M198.5 171L202.5 171L202.5 174.3L198.5 174.3ZM199.5 171M199.5 174.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="12" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M207.5 167.4L212.5 167.4L212.5 174.3L207.5 174.3ZM209.5 165.1L209.5 167.4M209.5 176.1L209.5 174.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="13" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M217.5 166L221.5 166L221.5 167.4L217.5 167.4ZM219.5 164.2L219.5 166M219.5 168.4L219.5 167.4" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="14" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M226.5 166L231.5 166L231.5 176L226.5 176ZM228.5 166M228.5 176" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="15" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M236.5 176L240.5 176L240.5 182.2L236.5 182.2ZM238.5 174.1L238.5 176M238.5 182.2" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="16" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M246.5 182.2L250.5 182.2L250.5 184.6L246.5 184.6ZM248.5 179.8L248.5 182.2M248.5 184.7L248.5 184.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="17" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M255.5 184.6L260.5 184.6L260.5 187.5L255.5 187.5ZM257.5 182.9L257.5 184.6M257.5 191L257.5 187.5" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="18" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M265.5 170L269.5 170L269.5 187.5L265.5 187.5ZM267.5 170M267.5 188.4L267.5 187.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="19" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M275.5 170L279.5 170L279.5 177L275.5 177ZM276.5 167.3L276.5 170M276.5 177" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="20" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M284.5 177L288.5 177L288.5 186.4L284.5 186.4ZM286.5 176.5L286.5 177M286.5 186.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="21" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M294.5 185.7L298.5 185.7L298.5 186.4L294.5 186.4ZM296.5 184.9L296.5 185.7M296.5 190.6L296.5 186.4" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="22" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M303.5 171.1L308.5 171.1L308.5 185.7L303.5 185.7ZM305.5 171.1M305.5 185.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="23" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M313.5 167.1L317.5 167.1L317.5 171.1L313.5 171.1ZM315.5 163.6L315.5 167.1M315.5 171.1" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="24" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M323.5 167.1L327.5 167.1L327.5 172.8L323.5 172.8ZM325.5 167.1M325.5 172.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="25" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M332.5 172.8L337.5 172.8L337.5 182.3L332.5 182.3ZM334.5 169.3L334.5 172.8M334.5 182.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="26" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M342.5 182.3L346.5 182.3L346.5 195.7L342.5 195.7ZM344.5 181.5L344.5 182.3M344.5 195.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="27" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M351.5 190.9L356.5 190.9L356.5 195.7L351.5 195.7ZM353.5 190.3L353.5 190.9M353.5 195.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="28" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M361.5 181L365.5 181L365.5 190.9L361.5 190.9ZM363.5 181M363.5 192.2L363.5 190.9" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="29" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M371.5 181L375.5 181L375.5 185L371.5 185ZM373.5 181M373.5 186.7L373.5 185" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="30" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M380.5 185L385.5 185L385.5 188.7L380.5 188.7ZM382.5 182.1L382.5 185M382.5 189.1L382.5 188.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="31" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M390.5 178.8L394.5 178.8L394.5 188.7L390.5 188.7ZM392.5 178.8M392.5 189.7L392.5 188.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="32" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M400.5 178.8L404.5 178.8L404.5 185.8L400.5 185.8ZM401.5 175.1L401.5 178.8M401.5 188L401.5 185.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="33" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M409.5 185.8L413.5 185.8L413.5 193.4L409.5 193.4ZM411.5 182.4L411.5 185.8M411.5 194.5L411.5 193.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="34" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M419.5 193.4L423.5 193.4L423.5 194.2L419.5 194.2ZM421.5 187.9L421.5 193.4M421.5 194.2" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="35" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M428.5 194.2L433.5 194.2L433.5 202.7L428.5 202.7ZM430.5 192.4L430.5 194.2M430.5 202.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="36" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M438.5 202.5L442.5 202.5L442.5 202.7L438.5 202.7ZM440.5 201.6L440.5 202.5M440.5 205L440.5 202.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="37" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M448.5 199L452.5 199L452.5 202.5L448.5 202.5ZM450.5 198.6L450.5 199M450.5 205.3L450.5 202.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="38" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M457.5 197.8L462.5 197.8L462.5 199L457.5 199ZM459.5 193.5L459.5 197.8M459.5 199" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="39" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M467.5 197.8L471.5 197.8L471.5 207.3L467.5 207.3ZM469.5 197.1L469.5 197.8M469.5 208.4L469.5 207.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="40" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M477.5 204.1L481.5 204.1L481.5 207.3L477.5 207.3ZM478.5 198.8L478.5 204.1M478.5 210.7L478.5 207.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="41" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M486.5 201L490.5 201L490.5 204.1L486.5 204.1ZM488.5 201M488.5 205.6L488.5 204.1" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="42" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M496.5 192.9L500.5 192.9L500.5 201L496.5 201ZM498.5 192.9M498.5 201.2L498.5 201" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="43" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M505.5 191.2L510.5 191.2L510.5 192.9L505.5 192.9ZM507.5 186.8L507.5 191.2M507.5 192.9" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="44" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M515.5 185.5L519.5 185.5L519.5 191.2L515.5 191.2ZM517.5 183.6L517.5 185.5M517.5 191.5L517.5 191.2" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="45" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M525.5 185L529.5 185L529.5 185.5L525.5 185.5ZM527.5 178L527.5 185M527.5 187L527.5 185.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="46" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M534.5 185L539.5 185L539.5 195.3L534.5 195.3ZM536.5 184.2L536.5 185M536.5 195.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="47" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M544.5 192.8L548.5 192.8L548.5 195.3L544.5 195.3ZM546.5 188.9L546.5 192.8M546.5 195.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="48" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M553.5 192.8L558.5 192.8L558.5 200.8L553.5 200.8ZM555.5 192.4L555.5 192.8M555.5 200.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="49" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M563.5 200.8L567.5 200.8L567.5 210.1L563.5 210.1ZM565.5 200.8M565.5 210.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="50" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M573.5 210.1L577.5 210.1L577.5 220.7L573.5 220.7ZM575.5 210.1M575.5 220.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="51" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M582.5 218.5L587.5 218.5L587.5 220.7L582.5 220.7ZM584.5 213.5L584.5 218.5M584.5 220.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="52" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M592.5 211.3L596.5 211.3L596.5 218.5L592.5 218.5ZM594.5 207.4L594.5 211.3M594.5 218.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="53" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M602.5 209.8L606.5 209.8L606.5 211.3L602.5 211.3ZM603.5 206.3L603.5 209.8M603.5 211.8L603.5 211.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="54" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M611.5 209.8L615.5 209.8L615.5 210.7L611.5 210.7ZM613.5 209.7L613.5 209.8M613.5 213.7L613.5 210.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="55" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M621.5 210.7L625.5 210.7L625.5 214.5L621.5 214.5ZM623.5 207.2L623.5 210.7M623.5 214.5" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="56" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M630.5 214.5L635.5 214.5L635.5 215.9L630.5 215.9ZM632.5 214.5M632.5 219.7L632.5 215.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="57" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M640.5 215.9L644.5 215.9L644.5 229.9L640.5 229.9ZM642.5 215.9M642.5 231.4L642.5 229.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="58" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M650.5 228.8L654.5 228.8L654.5 229.9L650.5 229.9ZM652.5 224.7L652.5 228.8M652.5 230.1L652.5 229.9" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="59" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M659.5 225.4L664.5 225.4L664.5 228.8L659.5 228.8ZM661.5 223.8L661.5 225.4M661.5 228.8" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="60" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M669.5 225.4L673.5 225.4L673.5 227.5L669.5 227.5ZM671.5 224.9L671.5 225.4M671.5 232.5L671.5 227.5" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="61" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M679.5 227.5L683.5 227.5L683.5 234.4L679.5 234.4ZM680.5 226.3L680.5 227.5M680.5 234.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="62" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M688.5 234.4L692.5 234.4L692.5 253L688.5 253ZM690.5 234.4M690.5 253" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="63" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M698.5 250.6L702.5 250.6L702.5 253L698.5 253ZM700.5 246.8L700.5 250.6M700.5 253" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="64" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M707.5 243.3L712.5 243.3L712.5 250.6L707.5 250.6ZM709.5 242.8L709.5 243.3M709.5 250.6" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="65" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M717.5 237.2L721.5 237.2L721.5 243.3L717.5 243.3ZM719.5 237.2M719.5 244.9L719.5 243.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="66" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M727.5 237.2L731.5 237.2L731.5 242.1L727.5 242.1ZM729.5 237L729.5 237.2M729.5 242.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="67" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M736.5 242.1L741.5 242.1L741.5 242.1L736.5 242.1ZM738.5 236.5L738.5 242.1M738.5 242.1" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="68" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M746.5 242.1L750.5 242.1L750.5 252.8L746.5 252.8ZM748.5 241.5L748.5 242.1M748.5 252.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="69" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M755.5 252.8L760.5 252.8L760.5 259.4L755.5 259.4ZM757.5 252.8M757.5 259.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="70" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M765.5 259.4L769.5 259.4L769.5 262L765.5 262ZM767.5 256.9L767.5 259.4M767.5 264.8L767.5 262" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="71" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M775.5 262L779.5 262L779.5 265.3L775.5 265.3ZM777.5 262M777.5 268L777.5 265.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="72" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M784.5 265.1L789.5 265.1L789.5 265.3L784.5 265.3ZM786.5 260.7L786.5 265.1M786.5 265.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="73" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M794.5 258.5L798.5 258.5L798.5 265.1L794.5 265.1ZM796.5 258.5M796.5 270.4L796.5 265.1" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="74" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M804.5 258.3L808.5 258.3L808.5 258.5L804.5 258.5ZM805.5 256.4L805.5 258.3M805.5 259.9L805.5 258.5" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="75" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M813.5 258.3L817.5 258.3L817.5 265.9L813.5 265.9ZM815.5 258.3M815.5 266.2L815.5 265.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="76" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M823.5 265.9L827.5 265.9L827.5 270.6L823.5 270.6ZM825.5 264.9L825.5 265.9M825.5 271.8L825.5 270.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="77" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M832.5 270.6L837.5 270.6L837.5 277.1L832.5 277.1ZM834.5 269.2L834.5 270.6M834.5 277.9L834.5 277.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="78" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M842.5 277.1L846.5 277.1L846.5 285.3L842.5 285.3ZM844.5 277.1M844.5 285.6L844.5 285.3" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="79" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M852.5 283.2L856.5 283.2L856.5 285.3L852.5 285.3ZM854.5 282.4L854.5 283.2M854.5 288.6L854.5 285.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="80" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M861.5 283.2L866.5 283.2L866.5 287.7L861.5 287.7ZM863.5 282.7L863.5 283.2M863.5 291.7L863.5 287.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="81" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M871.5 287.7L875.5 287.7L875.5 289.4L871.5 289.4ZM873.5 286.7L873.5 287.7M873.5 292.5L873.5 289.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="82" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M881.5 289.4L885.5 289.4L885.5 295.2L881.5 295.2ZM882.5 287.8L882.5 289.4M882.5 295.2" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="83" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M890.5 293.7L894.5 293.7L894.5 295.2L890.5 295.2ZM892.5 293.2L892.5 293.7M892.5 297.5L892.5 295.2" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="84" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M900.5 293.7L904.5 293.7L904.5 295.9L900.5 295.9ZM902.5 291.6L902.5 293.7M902.5 296.7L902.5 295.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="85" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M909.5 295.9L914.5 295.9L914.5 307.8L909.5 307.8ZM911.5 295.9M911.5 307.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M919.5 307.8L923.5 307.8L923.5 308.1L919.5 308.1ZM921.5 307.8M921.5 315.8L921.5 308.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="87" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M929.5 308.1L933.5 308.1L933.5 310.8L929.5 310.8ZM931.5 308.1M931.5 316.5L931.5 310.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M938.5 303.6L943.5 303.6L943.5 310.8L938.5 310.8ZM940.5 303.2L940.5 303.6M940.5 310.8" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M948.5 303.6L952.5 303.6L952.5 313L948.5 313ZM950.5 301.9L950.5 303.6M950.5 314.3L950.5 313" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M957.5 311.9L962.5 311.9L962.5 313L957.5 313ZM959.5 309.4L959.5 311.9M959.5 314.8L959.5 313" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M967.5 311.9L971.5 311.9L971.5 318.6L967.5 318.6ZM969.5 311.9M969.5 323.4L969.5 318.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="92" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M977.5 313.3L981.5 313.3L981.5 318.6L977.5 318.6ZM979.5 313.3M979.5 319.1L979.5 318.6" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="93" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M986.5 313.3L991.5 313.3L991.5 317.7L986.5 317.7ZM988.5 310.9L988.5 313.3M988.5 319L988.5 317.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="94" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M996.5 314.3L1000.5 314.3L1000.5 317.7L996.5 317.7ZM998.5 314.3M998.5 322.9L998.5 317.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="95" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1006.5 314.3L1010.5 314.3L1010.5 316.6L1006.5 316.6ZM1007.5 311.2L1007.5 314.3M1007.5 316.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="96" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1015.5 316.6L1019.5 316.6L1019.5 318.8L1015.5 318.8ZM1017.5 313.9L1017.5 316.6M1017.5 318.8L1017.5 318.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="97" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1025.5 318.8L1029.5 318.8L1029.5 326.8L1025.5 326.8ZM1027.5 318.8M1027.5 328.4L1027.5 326.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="98" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1034.5 326.8L1039.5 326.8L1039.5 329.1L1034.5 329.1ZM1036.5 326.8M1036.5 334.5L1036.5 329.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="99" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1044.5 328.4L1048.5 328.4L1048.5 329.1L1044.5 329.1ZM1046.5 323.1L1046.5 328.4M1046.5 329.6L1046.5 329.1" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="100" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1054.5 328.4L1058.5 328.4L1058.5 335L1054.5 335ZM1056.5 324.1L1056.5 328.4M1056.5 335.7L1056.5 335" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="101" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1063.5 330.1L1068.5 330.1L1068.5 335L1063.5 335ZM1065.5 327.8L1065.5 330.1M1065.5 335" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="102" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1073.5 330.1L1077.5 330.1L1077.5 349.1L1073.5 349.1ZM1075.5 330.1M1075.5 349.1" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="103" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1082.5 349.1L1087.5 349.1L1087.5 350.6L1082.5 350.6ZM1084.5 343.3L1084.5 349.1M1084.5 350.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="104" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1092.5 350.6L1096.5 350.6L1096.5 360.7L1092.5 360.7ZM1094.5 350.6M1094.5 360.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="105" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1102.5 359.4L1106.5 359.4L1106.5 360.7L1102.5 360.7ZM1104.5 359.4M1104.5 364.5L1104.5 360.7" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="106" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1111.5 359.4L1116.5 359.4L1116.5 360.9L1111.5 360.9ZM1113.5 353.7L1113.5 359.4M1113.5 362.5L1113.5 360.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="107" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1121.5 360.9L1125.5 360.9L1125.5 370.4L1121.5 370.4ZM1123.5 360.9M1123.5 370.4" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="108" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1131.5 370.4L1135.5 370.4L1135.5 376.9L1131.5 376.9ZM1132.5 370.4M1132.5 378.8L1132.5 376.9" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="109" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1140.5 365.3L1145.5 365.3L1145.5 376.9L1140.5 376.9ZM1142.5 364.5L1142.5 365.3M1142.5 376.9" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="110" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1150.5 362.8L1154.5 362.8L1154.5 365.3L1150.5 365.3ZM1152.5 362.8M1152.5 370.3L1152.5 365.3" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="111" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1159.5 362.8L1164.5 362.8L1164.5 364.2L1159.5 364.2ZM1161.5 358.1L1161.5 362.8M1161.5 364.2" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="112" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1169.5 364.2L1173.5 364.2L1173.5 364.8L1169.5 364.8ZM1171.5 364.2M1171.5 368L1171.5 364.8" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="113" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1179.5 364.8L1183.5 364.8L1183.5 371.6L1179.5 371.6ZM1181.5 362.8L1181.5 364.8M1181.5 371.8L1181.5 371.6" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="114" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M1188.5 362L1193.5 362L1193.5 371.6L1188.5 371.6ZM1190.5 362M1190.5 372.4L1190.5 371.6" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="115" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1198.5 358.3L1202.5 358.3L1202.5 362L1198.5 362ZM1200.5 358.3M1200.5 362.7L1200.5 362" fill="#d95253" stroke="#d95253" ecmeta_series_index="0" ecmeta_data_index="116" ecmeta_ssr_type="chart" class="zr41-cls-146"></path>
+<path d="M1208.5 358.3L1212.5 358.3L1212.5 361.7L1208.5 361.7ZM1209.5 357.4L1209.5 358.3M1209.5 361.7" fill="#1a9f84" stroke="#1a9f84" ecmeta_series_index="0" ecmeta_data_index="117" ecmeta_ssr_type="chart" class="zr41-cls-145"></path>
+<path d="M-5 -5l341 0l0 50l-341 0Z" transform="translate(30 23)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr41-cls-144"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:18px;font-family:Microsoft YaHei, PingFang SC, sans-serif;font-weight:bold;" xml:space="preserve" y="9" transform="translate(30 23)" fill="#464646">小杨 · 累计原始分 K 线</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei, PingFang SC, sans-serif;" y="34" transform="translate(30 23)" fill="#6E7079">模拟实验：每根=一场，影线来自模拟逐圈累计；不含台版曲线</text>
+<style ><![CDATA[
+.zr41-cls-144:hover {
+pointer-events:none;
+}
+.zr41-cls-145:hover {
+cursor:pointer;
+fill:rgba(28,174,145,1);
+stroke-width:2;
+}
+.zr41-cls-146:hover {
+cursor:pointer;
+fill:rgba(238,90,91,1);
+stroke-width:2;
+}
+
+]]>
+
+</style>
+</svg>

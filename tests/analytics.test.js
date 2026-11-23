@@ -1,0 +1,12 @@
+const assert=require('assert'),A=require('../miniprogram/lib/analytics');
+function run(){const make=(id,teamId,values,source)=>({id,teamId,status:'closed',source,createdAt:Number(id)*1000,players:[{id:'p',userId:'u',name:'我'},{id:'q',userId:'v',name:'对手'}],rounds:values.map(value=>({scores:{p:value,q:-value,table:0}}))});
+const team=make('1','t',[10,-20,15]),plain=make('2','',[100,-10]),other=make('3','other',[-50,5]);const live=Object.assign({},make('4','t',[999]),{status:'active'}),sim=make('5','t',[999],'simulation');
+const all=[other,team,plain,live,sim],personal=A.analyse(all,'u');assert.equal(personal.totalMatches,3);assert.equal(personal.totalScore,50);assert.equal(personal.candles[0].open,0);assert.equal(personal.candles[0].close,5);assert.equal(personal.candles[0].high,10);assert.equal(personal.candles[0].low,-10);assert.equal(personal.candles[1].open,5);assert.equal(personal.candles[1].high,105);
+const group=A.teamRadar(all,{id:'t',people:[{id:'u',name:'我'},{id:'v',name:'对手'}]});assert.equal(group.members[0].totalMatches,1);assert.equal(group.members[0].totalScore,5);assert.equal(group.members[0].eligible,false);
+const metrics=A.analyse([team],'u');assert.equal(metrics.roundMean,5/3);assert.equal(metrics.prr,2/3);assert.equal(metrics.plr,12.5/20);assert.equal(metrics.lateMean,-2.5);assert.equal(metrics.trailingMean,15);assert(Math.abs(metrics.sigma-Math.sqrt((Math.pow(10-5/3,2)+Math.pow(-20-5/3,2)+Math.pow(15-5/3,2))/3))<1e-10);
+assert.equal(A.axes.map(a=>a.symbol).join(''),'得盈势稳劲韧');assert(A.axes.every(a=>a.description));assert.equal(A.axes[3].inverse,true);
+const long=A.teamRadar([make('6','t',[1,-2,3,-4,5,-6,7,-8,9,-10,11,-12])],{id:'t',people:[{id:'u',name:'我'},{id:'v',name:'对手'}]});assert.equal(long.referenceCount,2);assert(long.members.every(m=>m.dimensions.length===6&&m.dimensions.every(d=>d.value>=0&&d.value<=100)));assert.equal(long.members[0].dimensions[3].value,50);
+const legacy=make('7','t',[20],'legacy'),old=A.analyse([legacy],'u');assert.equal(old.totalRounds,0);assert.equal(old.candles[0].high,20);assert.equal(old.candles[0].low,0);assert.equal(old.candles[0].hasRealWicks,false);
+const late=make('8','t',[4,5,6]);delete late.rounds[0].scores.p;assert.equal(A.analyse([late],'u').totalRounds,2);
+assert.equal(A.analyse(all,'not_joined').candles.length,0);return 'PASS 战队/个人范围隔离、真实影线、12圈门槛、历史不造影线、排除模拟与未参赛圈';}
+module.exports=run;if(require.main===module)console.log(run());
