@@ -2,5 +2,6 @@
     "navigationBarTitleText":  "成员管理",
     "usingComponents":  {
                             "score-chart":  "/components/score-chart/score-chart"
-                        }
+                        },
+    "enablePullDownRefresh":  true
 }
