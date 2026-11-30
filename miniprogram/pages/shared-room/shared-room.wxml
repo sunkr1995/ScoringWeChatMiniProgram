@@ -1,0 +1,12 @@
+<view class="page">
+ <view class="error" wx:if="{{error}}" bindtap="load">{{error}} · 点击重试</view>
+ <view class="empty" wx:if="{{loading && !room}}">正在加载对局…</view>
+ <block wx:if="{{room}}">
+  <view class="hero"><view class="eyebrow">MATCH REPORT</view><view class="title">{{room.status==='closed'?'已结束对局':'进行中对局'}}</view><view class="footer-note share-note">只读战报 · 查看不会加入牌局，不授予计分或修改权限。下拉刷新获取最新记录。</view></view>
+  <view class="card"><view class="section">累计积分</view><view class="muted">创建于 {{createdText}}</view><view wx:for="{{players}}" wx:key="id" class="row ledger"><view class="row"><image wx:if="{{item.avatar}}" class="avatar-image" src="{{item.avatar}}" mode="aspectFill"/><text>{{item.name}}</text></view><text class="share-score {{item.total>0?'pos':item.total<0?'neg':'zero'}}">{{item.total}}</text></view></view>
+  <view class="card"><view class="section">逐圈记录 · {{rows.length}}圈</view><scroll-view scroll-x><view style="width:{{150+players.length*140}}rpx" class="share-table"><view class="table-row"><view class="first">圈数 / 时间</view><view wx:for="{{players}}" wx:key="id" class="cell">{{item.name}}</view></view><view wx:for="{{rows}}" wx:key="id" class="table-row"><view class="first">第{{item.sequence}}圈<view class="muted">{{item.time}}</view></view><view wx:for="{{item.cells}}" wx:for-item="cell" wx:key="id" class="cell {{cell.value>0?'pos':cell.value<0?'neg':'zero'}}">{{cell.value===null?'—':cell.value}}</view></view></view></scroll-view><view wx:if="{{!rows.length}}" class="empty">暂无计分</view></view>
+  <view class="card" wx:if="{{room.settlement}}"><view class="section">结算 · {{room.settlement.multiplier}}倍</view><view class="muted">{{closedText}}</view><view wx:for="{{ranking}}" wx:key="id" class="row ledger"><text>{{item.rank}}. {{item.name}}</text><text class="{{item.score>0?'pos':item.score<0?'neg':'zero'}}">{{item.score}}</text></view><view wx:if="{{room.fee}}" class="row ledger"><text>台版（不参与排名）</text><text>{{tableFinal}}</text></view></view>
+  <view wx:else class="footer-note">牌局尚未结算。</view>
+  <view class="footer-note">持有分享链接的人可查看并转发本对局的昵称、头像和积分记录。</view><button class="primary wide" open-type="share">分享只读战报</button>
+ </block>
+</view>

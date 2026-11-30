@@ -28,7 +28,8 @@ function changeRoom(r,a,p,u,now,token){
 function changeTeam(t,a,p,u,now,token){check(t.status==='active','战队已解散');if(t.requests.includes(token))return t;
  if(a==='join'){if(t.members.includes(u))return t;check(p.invite&&p.invite===t.invite,'邀请无效');t.members.push(u);t.people.push({id:u,name:name(p.name)});}
  else{check(t.members.includes(u),'仅战队成员可操作');
- if(a==='fund'){check(admin(t,u),'仅管理员可修改');check(String(p.remark||'').trim(),'备注必填');let delta;
+ if(a==='rename'){check(t.captain===u,'仅队长可修改战队名称');t.name=name(p.name);}
+ else if(a==='fund'){check(admin(t,u),'仅管理员可修改');check(String(p.remark||'').trim(),'备注必填');let delta;
  if(p.type==='reverse'){const x=t.ledger.find(x=>x.id===p.originalId);check(x&&!x.reversedBy&&x.type!=='reverse','记录已冲销或不可冲销');delta=-x.delta;x.reversedBy=p.id;}
  else{int(p.amount,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER);check(['set','add','subtract'].includes(p.type),'无效类型');check(p.type==='set'||p.amount>0,'增减金额应大于0');delta=p.type==='set'?p.amount-t.balance:p.type==='add'?p.amount:-p.amount;}
  const before=t.balance;int(before+delta,-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER);t.balance+=delta;t.ledger.push({id:p.id,type:p.type,originalId:p.originalId||'',delta,before,after:t.balance,remark:p.remark.trim(),operator:u,time:now});}

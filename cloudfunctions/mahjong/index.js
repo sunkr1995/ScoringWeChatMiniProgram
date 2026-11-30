@@ -20,6 +20,15 @@ exports.main=async(event)=>{try{
  else if(action==='profile'){const n=D.name(p.name),old=await get(profiles,uid)||{};const avatar=Object.prototype.hasOwnProperty.call(p,'avatar')?p.avatar:old.avatar||'';D.check(typeof avatar==='string'&&(!avatar||(avatar.startsWith('cloud://')&&avatar.includes('/avatars/'+uid+'/'))),'请使用本人上传的头像');await profiles.doc(uid).set({data:{name:n,avatar}});out={name:n,avatar};}
  else if(action==='list'){D.check(['room','team'].includes(p.kind),'无效类型');out=await hydrate((await all(entities.where({kind:p.kind,members:uid}))).map(strip));}
  else if(action==='get'){const e=await get(entities,p.id);D.check(e&&e.members.includes(uid),'记录不存在或无访问权限');out=(await hydrate([strip(e)]))[0];}
+ else if(action==='createShare'){
+  out=await updateEntity(p.id,async r=>{D.check(r.kind==='room'&&r.members.includes(uid)&&!r.isDemo,'仅牌局参与者可分享');if(!r.shareToken)r.shareToken=crypto.randomBytes(16).toString('hex');return {token:r.shareToken};});
+ }
+ else if(action==='readShare'){
+  D.check(typeof p.token==='string'&&/^[a-f0-9]{32}$/.test(p.token),'分享链接无效');
+  const matches=(await entities.where({kind:'room',shareToken:p.token}).limit(1).get()).data;
+  D.check(matches.length&&!matches[0].isDemo,'分享已失效或牌局已删除');
+  const room=(await hydrate([strip(matches[0])]))[0];out=require('./room-share').view(room);
+ }
  else if(action==='teamRooms'){const team=await get(entities,p.id);D.check(team&&team.kind==='team'&&team.members.includes(uid),'仅成员可查看');if(p.period)out=await require('./team-rooms').load(entities,db.command,p.id,p.period,all);else{const rooms=await all(entities.where({kind:'room',teamId:p.id,status:'closed'}));out=rooms.map(r=>{const x=strip(r);delete x.requests;delete x.members;return x;});}}
  else if(action==='createRoom'||action==='createTeam'){
   D.check(typeof p.requestId==='string'&&p.requestId.length<100,'缺少请求标识');const eid=crypto.createHash('sha256').update(uid+action+p.requestId).digest('hex').slice(0,24);
