@@ -58,7 +58,7 @@ exports.main=async(event)=>{try{
  }
  else if(action==='code'){
   const r=await get(entities,p.id);D.check(r&&r.kind==='room'&&r.status==='active'&&r.members.includes(uid),'无法邀请');
-  const image=await cloud.openapi.wxacode.getUnlimited({scene:r.id,page:'pages/room/room',checkPath:false,envVersion:'trial',width:430});
+  const image=await cloud.openapi.wxacode.getUnlimited({scene:r.id,page:'pages/room/room',checkPath:false,envVersion:'release',width:430});
   const uploaded=await cloud.uploadFile({cloudPath:'room-codes/'+r.id+'.png',fileContent:image.buffer});out=uploaded.fileID;
  }else throw Error('未知请求');return {ok:true,data:out};
  }catch(e){console.error(e);return {ok:false,error:e.message||'服务暂不可用'};}};
