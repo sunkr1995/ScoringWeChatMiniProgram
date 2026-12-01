@@ -1,7 +1,7 @@
-<view class="page"><view wx:if="{{error}}" class="error" bindtap="load">{{error}} · 点击重试</view>
+<view class="theme-shell {{themeId==='original'&&!darkMode?'':'theme-modern'}} {{darkMode?'theme-dark':''}}" style="{{themeStyle}}"><view class="page"><view wx:if="{{error}}" class="error" bindtap="load">{{error}} · 点击重试</view>
  <view class="tabs"><view class="tab {{status==='active'?'selected':''}}" data-status="active" bindtap="switchStatus">进行中</view><view class="tab {{status==='closed'?'selected':''}}" data-status="closed" bindtap="switchStatus">已结束</view></view>
  <view class="row section"><text>战队赛记录</text><picker mode="date" fields="month" value="{{month}}" bindchange="monthChange" disabled="{{loading}}"><text class="link">{{month}} ▾</text></picker></view>
  <view class="footer-note record-note">按创建月份筛选，最近牌局在前。点击仅查看，不会加入牌局或获得计分、修改权限。</view>
  <view wx:for="{{rooms}}" wx:key="id" class="card" data-id="{{item.id}}" bindtap="openRoom"><view class="row section"><text class="muted">{{item.status==='active'?'进行中':'已结束'}}</text><text class="pill">只读查看</text></view><view class="grid"><view wx:for="{{item.playersView}}" wx:for-item="p" wx:key="id" class="player"><view class="avatar {{p.id==='table'?'table':''}}"><image wx:if="{{p.avatar}}" class="avatar-image" src="{{p.avatar}}" mode="aspectFill"/><text wx:else>{{p.letter}}</text></view><text class="score {{p.score>0?'pos':p.score<0?'neg':'zero'}}">{{p.score}}</text></view></view><view class="timestamp">{{item.timeText}}</view></view>
  <view wx:if="{{loading}}" class="empty">加载中…</view><view wx:elif="{{!rooms.length}}" class="empty">本月暂无{{status==='active'?'进行中':'已结束'}}战队赛</view><button wx:if="{{hasMore}}" class="secondary wide record-more" bindtap="loadMore" disabled="{{loading}}">加载更多</button>
-</view>
+</view></view>

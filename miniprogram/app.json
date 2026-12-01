@@ -15,16 +15,18 @@
                   "pages/shared-room/shared-room",
                   "pages/team-records/team-records"
               ],
+    "darkmode": true,
+    "themeLocation": "theme.json",
     "window":  {
                    "navigationBarTitleText":  "麻将计分",
-                   "navigationBarBackgroundColor":  "#ffffff",
-                   "navigationBarTextStyle":  "black",
-                   "backgroundColor":  "#f6f7f8"
+                   "navigationBarBackgroundColor":  "@navBg",
+                   "navigationBarTextStyle":  "@navText",
+                   "backgroundColor":  "@pageBg"
                },
     "tabBar":  {
-                   "color":  "#8a9199",
-                   "selectedColor":  "#17a34a",
-                   "backgroundColor":  "#ffffff",
+                   "color":  "@tabText",
+                   "selectedColor":  "@tabSelected",
+                   "backgroundColor":  "@tabBg",
                    "list":  [
                                 {
                                     "pagePath":  "pages/home/home",

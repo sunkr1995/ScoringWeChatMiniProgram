@@ -1,7 +1,8 @@
-const S=require('../../lib/service');
+const S=require('../../lib/service'),Theme=require('../../lib/theme');
 const time=t=>new Date(t+28800000).toISOString().replace('T',' ').slice(0,19);
 Page({data:{status:'active',month:time(Date.now()).slice(0,7),rooms:[],loading:false,error:'',hasMore:false},
  onLoad(q){this.teamId=q.id;this.load();},
+ onShow(){Theme.apply(this);},
  async load(more=false){if(this.data.loading)return;more=more===true;this.setData({loading:true,error:''});const page=more?this.page+1:0;
   try{const result=await S.call('teamRecords',{id:this.teamId,status:this.data.status,month:this.data.month,page});const rooms=result.rooms.map(r=>{const players=r.players.map(p=>Object.assign({},p,{letter:Array.from(p.name)[0]}));if(r.fee)players.push({id:'table',name:'台版',letter:'台',score:r.table});return Object.assign({},r,{playersView:players,timeText:time(r.createdAt)});});this.page=page;this.setData({rooms:more?this.data.rooms.concat(rooms):rooms,hasMore:result.hasMore});}
   catch(e){this.setData({error:e.message||'加载失败',...(more?{}:{rooms:[],hasMore:false})});}finally{this.setData({loading:false});}},

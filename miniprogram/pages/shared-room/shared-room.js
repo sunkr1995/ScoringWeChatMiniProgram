@@ -1,7 +1,8 @@
-const S=require('../../lib/service'),D=require('../../lib/domain');
+const S=require('../../lib/service'),D=require('../../lib/domain'),Theme=require('../../lib/theme');
 const time=t=>t?new Date(t+28800000).toISOString().replace('T',' ').slice(0,19):'';
 Page({data:{loading:false,error:'',room:null,players:[],rows:[],ranking:[],teamReadOnly:false},
  onLoad(q){this.teamId=q.teamId||'';this.roomId=q.id||'';this.setData({teamReadOnly:!!this.teamId});this.token=q.token||q.scene&&decodeURIComponent(q.scene)||'';this.load();},
+ onShow(){Theme.apply(this);},
  async load(){if(this.data.loading)return;this.setData({loading:true,error:''});try{
   const r=await S.call(this.teamId?'readTeamRoom':'readShare',this.teamId?{teamId:this.teamId,id:this.roomId}:{token:this.token}),totals=D.totals(r),players=r.players.map(p=>Object.assign({},p,{total:totals[p.id]||0}));
   if(r.fee)players.push({id:'table',name:'台版',total:totals.table||0});

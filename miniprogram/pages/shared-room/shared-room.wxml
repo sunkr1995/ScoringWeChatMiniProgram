@@ -1,4 +1,4 @@
-<view class="page">
+<view class="theme-shell {{themeId==='original'&&!darkMode?'':'theme-modern'}} {{darkMode?'theme-dark':''}}" style="{{themeStyle}}"><view class="page">
  <view class="error" wx:if="{{error}}" bindtap="load">{{error}} · 点击重试</view>
  <view class="empty" wx:if="{{loading && !room}}">正在加载对局…</view>
  <block wx:if="{{room}}">
@@ -9,4 +9,4 @@
   <view wx:else class="footer-note">牌局尚未结算。</view>
   <block wx:if="{{!teamReadOnly}}"><view class="footer-note">持有分享链接的人可查看并转发本对局的昵称、头像和积分记录。</view><button class="primary wide" open-type="share">分享只读战报</button></block><view wx:else class="footer-note">本页仅限当前战队成员查看，不会加入牌局。</view>
  </block>
-</view>
+</view></view>

@@ -1,0 +1,18 @@
+{
+  "light": {
+    "navBg": "#ffffff",
+    "navText": "black",
+    "pageBg": "#f2f2f7",
+    "tabText": "#6e6e73",
+    "tabSelected": "#007aff",
+    "tabBg": "#ffffff"
+  },
+  "dark": {
+    "navBg": "#1c1c1e",
+    "navText": "white",
+    "pageBg": "#000000",
+    "tabText": "#aeaeb2",
+    "tabSelected": "#0a84ff",
+    "tabBg": "#1c1c1e"
+  }
+}
