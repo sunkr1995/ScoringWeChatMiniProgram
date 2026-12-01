@@ -1,0 +1,1 @@
+.score-row{flex-wrap:wrap}.score-name{flex:1 0 100%}.score-input{margin-left:auto}.spectator-input{color:#9299a1;background:#efefeb}.score-row .sign{font-size:26rpx}

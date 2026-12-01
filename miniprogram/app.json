@@ -12,7 +12,8 @@
                   "pages/team-ledger/team-ledger",
                   "pages/team-management/team-management",
                   "pages/team-results/team-results",
-                  "pages/shared-room/shared-room"
+                  "pages/shared-room/shared-room",
+                  "pages/team-records/team-records"
               ],
     "window":  {
                    "navigationBarTitleText":  "麻将计分",

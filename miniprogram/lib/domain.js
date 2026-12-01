@@ -11,7 +11,19 @@ function changeRoom(r,a,p,u,now,token){
  if(a==='join'||a==='add'){if(a==='join'&&r.members.includes(u))return r;check(r.players.length<20,'最多20名玩家');const id=a==='join'?u:p.id;check(id&&!r.players.some(x=>x.id===id),'玩家已存在');r.players.push({id,userId:a==='join'?u:null,name:name(p.name)});if(a==='join')r.members.push(u);r.activity=now;}
  else if(a==='fee'){check(!r.rounds.length,'首次计分后台版锁定');r.fee=!!p.enabled;}
  else if(a==='team'){check(u===r.creator&&!r.rounds.length,'仅房主可在首圈前改战队');r.teamId=p.teamId||'';}
- else if(a==='score'||a==='edit'){check(r.players.length>=2,'至少两名玩家');check(r.version===p.version,'牌局已更新，请刷新');let ids=r.players.map(x=>x.id);if(r.fee)ids.push('table');let old;if(a==='edit'){old=r.rounds[r.rounds.length-1];check(old&&old.id===p.roundId,'只能编辑最新一圈');ids=Object.keys(old.scores);}check(p.scores&&Object.keys(p.scores).length===ids.length&&ids.every(k=>Object.prototype.hasOwnProperty.call(p.scores,k)),'分数未填全或人员已变化');ids.forEach(k=>int(p.scores[k],k==='table'?0:-1000000,1000000));check(ids.reduce((s,k)=>s+p.scores[k],0)===0,'含台版的本圈分数必须零和');if(old){old.history=old.history||[];old.history.push({scores:old.scores,operator:old.operator,time:now});old.scores=p.scores;old.operator=u;old.updatedAt=now;}else r.rounds.push({id:p.roundId,sequence:r.rounds.length+1,scores:p.scores,time:now,operator:u});totals(r);r.activity=now;}
+ else if(a==='score'||a==='edit'){
+  check(r.players.length>=2,'至少两名玩家');check(r.version===p.version,'牌局已更新，请刷新');
+  let old;if(a==='edit'){old=r.rounds[r.rounds.length-1];check(old&&old.id===p.roundId,'只能编辑最新一圈');}
+  const roster=old?(old.roster||Object.keys(old.scores).filter(id=>id!=='table')):r.players.map(x=>x.id),spectators=p.spectators===undefined?[]:p.spectators;
+  check(Array.isArray(spectators)&&new Set(spectators).size===spectators.length&&spectators.every(id=>roster.includes(id)),'旁观名单无效');
+  const playing=roster.filter(id=>!spectators.includes(id));check(playing.length>=2,'本圈至少两名玩家上桌');
+  const ids=playing.slice();if(r.fee)ids.push('table');
+  check(p.scores&&typeof p.scores==='object'&&!Array.isArray(p.scores)&&Object.keys(p.scores).length===ids.length&&ids.every(k=>Object.prototype.hasOwnProperty.call(p.scores,k)),'分数未填全或人员已变化');
+  ids.forEach(k=>int(p.scores[k],k==='table'?0:-1000000,1000000));check(ids.reduce((s,k)=>s+p.scores[k],0)===0,'含台版的本圈分数必须零和');
+  if(old){old.history=old.history||[];old.history.push({scores:old.scores,roster:old.roster||roster,spectators:old.spectators||[],operator:old.operator,time:now});old.scores=p.scores;old.roster=roster;old.spectators=spectators;old.operator=u;old.updatedAt=now;}
+  else r.rounds.push({id:p.roundId,sequence:r.rounds.length+1,scores:p.scores,roster,spectators,time:now,operator:u});
+  totals(r);r.activity=now;
+ }
  else if(a==='close'){int(p.multiplier,1,1000);const raw=totals(r);check(Object.values(raw).reduce((a,b)=>a+b,0)===0,'累计分含台版必须零和');const final={};Object.keys(raw).forEach(k=>{final[k]=raw[k]*p.multiplier;int(final[k],-Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER);});r.status='closed';r.closedAt=now;r.settlement={raw,final,multiplier:p.multiplier,reason:p.reason||'manual'};}
  else if(a==='claim'){const x=r.players.find(x=>x.id===p.id&&!x.userId);check(x,'身份不可认领');check(u!==r.creator,'房主已有自己的位置，不能认领其他玩家');check(!r.players.some(y=>y.userId===u&&y.id!==u),'你已认领本局的其他虚拟身份');check(!x.claimant||x.claimant===u,'该身份已有待确认申请');x.claimant=u;}
  else if(a==='acceptClaim'||a==='repairClaim'){
@@ -21,7 +33,7 @@ function changeRoom(r,a,p,u,now,token){
   const remap=scores=>{const next=Object.assign({},scores);let has=Object.prototype.hasOwnProperty.call(next,x.id),sum=next[x.id]||0;for(const y of duplicates){if(Object.prototype.hasOwnProperty.call(next,y.id)){has=true;sum+=next[y.id];delete next[y.id];}}if(has){int(sum,-1000000,1000000);next[x.id]=sum;}return next;};
   const mapped=r.rounds.map(round=>({scores:remap(round.scores),history:(round.history||[]).map(h=>Object.assign({},h,{scores:remap(h.scores)}))}));
   r.identityMerges=r.identityMerges||[];r.identityMerges.push({target:x.id,removed:duplicates.map(y=>y.id),userId:claimant,operator:u,time:now,before:r.rounds.map(round=>({id:round.id,scores:round.scores,history:round.history||[]}))});
-  r.rounds.forEach((round,i)=>{round.scores=mapped[i].scores;if(round.history)round.history=mapped[i].history;});r.players=r.players.filter(y=>!duplicates.includes(y));x.userId=claimant;delete x.claimant;if(!r.members.includes(claimant))r.members.push(claimant);r.activity=now;
+  r.rounds.forEach((round,i)=>{round.scores=mapped[i].scores;if(round.roster){round.roster=Array.from(new Set(round.roster.map(id=>duplicates.some(p=>p.id===id)?x.id:id)));round.spectators=round.roster.filter(id=>!Object.prototype.hasOwnProperty.call(round.scores,id));}if(round.history)round.history=mapped[i].history;});r.players=r.players.filter(y=>!duplicates.includes(y));x.userId=claimant;delete x.claimant;if(!r.members.includes(claimant))r.members.push(claimant);r.activity=now;
  }
  else throw Error('未知操作');r.version++;r.requests.push(token);return r;
 }
